@@ -71,7 +71,7 @@ assert(itinerary.includes('11:00–12:30') && itinerary.includes('11/30'));
 assert(itinerary.includes('不等於PINN已續住'));
 assert(itinerary.includes('15:00 還車'));
 assert(!itinerary.includes('已設定每天台灣時間09:00檢查'));
-assert(itinerary.includes('itinerary-routes.js?v=20261119'), 'route cache invalidation');
+assert(itinerary.includes('itinerary-routes.js?v=20261129'), 'route cache invalidation');
 console.log(`PASS: ${pages.length} pages, ${places.length} places, 8 maps, 3 photos per place, navigation, local links, privacy and stale-content guards.`);
 vm.runInNewContext(fs.readFileSync(path.join(root, 'other-places.js'), 'utf8'), ctx);
 assert.equal(ctx.window.OTHER_PLACES.length, 14);
@@ -105,8 +105,23 @@ assert(journal.includes('d.open=true'), 'journal: notes/photos open by default')
 assert(!itinerary.includes('src="itinerary-gallery.js'), 'journal: no duplicate legacy renderer');
 vm.runInNewContext(fs.readFileSync(path.join(root, 'journey-shell.js'), 'utf8'), ctx);
 for (const page of pages) assert(ctx.window.JOURNEY_SHELL.includes(`href="${page}"`), `journal shell: ${page} navigation`);
-for (const page of pages.filter(p=>p!=='itinerary.html')) assert(fs.readFileSync(path.join(root,page),'utf8').includes('site-theme.css?v=20261029p2'), `${page}: shared journal theme`);
+for (const page of pages.filter(p=>p!=='itinerary.html')) assert(fs.readFileSync(path.join(root,page),'utf8').includes('site-theme.css?v=20261129'), `${page}: shared journal theme`);
 for (const file of ['journey.js','journey-shell.js','journey.css','site-theme.css']) {
   assert(!/202602188790|6398654|5747085295|t8440304@gmail\.com|19,051|12,300/.test(fs.readFileSync(path.join(root,file),'utf8')), `${file}: private data guard`);
 }
 console.log('PASS: eight-day journal preserves every current source time slot; details/photos default open, all pages themed, public source privacy guards.');
+
+// Nov29 confirmed bookings must agree across fallback, journal and map data.
+assert(itinerary.includes('瀾山酒店 · 長沼 · 已預訂'));
+assert(itinerary.includes('koyamame roastery已確認12/17 11:00、2人'));
+assert(itinerary.includes('Henry已核對原訂單含早餐'));
+for (const d of [days[4],days[5]]) {
+  const stay=d.stops.find(p=>p.id==='sapporo-extra');
+  assert(stay.name.includes('瀾山') && stay.lat===42.9313057 && stay.lon===141.726833, 'Nov29 actual Naganuma hotel map');
+}
+assert(!journal.includes('未收到訂位確認'));
+for (const f of [...pages,'journey.js','journey-shell.js','itinerary-routes.js','itinerary-places.js']) {
+  assert(!/select-type\.com\/rsv\/cancel|tablecheck\.com\/(?:en\/)?reservation\/|@gmail\.com|8,153|19,051/.test(fs.readFileSync(path.join(root,f),'utf8')), `${f}: Nov29 private booking data`);
+}
+assert(extraHtml.includes('id="recent-research"') && extraHtml.includes('STER-MC') && extraHtml.includes('AOAO SAPPORO'));
+console.log('PASS: Nov29 hotel coordinates, confirmed reservations, breakfast and supplemental research; private confirmation details excluded.');

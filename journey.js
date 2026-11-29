@@ -59,7 +59,7 @@
     {
       "title": "港邊散步，往北出發。",
       "city": "函館 → 東室蘭",
-      "stay": "Dormy Inn · 訂單待補",
+      "stay": "Dormy Inn · 已預訂含早",
       "hero": "kanemori",
       "warning": "10:00前退房 · 15:00機場取車固定 · 夜鳴拉麵21:30–23:00，不為宵夜趕路",
       "rows": [
@@ -231,11 +231,11 @@
       ]
     },
     {
-      "title": "白色戀人條件式安排 → 莫埃來商店 → 再住札幌。",
-      "city": "札幌市區",
-      "stay": "札幌加住一晚 · 未訂",
+      "title": "白色戀人條件式安排 → 莫埃來商店 → 長沼。",
+      "city": "札幌 → 長沼",
+      "stay": "瀾山酒店 · 已預訂含早",
       "hero": "moere",
-      "warning": "照片冰箱貼12月服務待確認 · 莫埃來商店17時關 · 12/16飯店未訂",
+      "warning": "照片冰箱貼服務待確認 · 莫埃來後往長沼 · 22時前入住",
       "rows": [
         [
           "退房與前往公園",
@@ -262,7 +262,7 @@
           "moere"
         ],
         [
-          "回札幌入住",
+          "往長沼瀾山酒店入住",
           "sapporo-extra"
         ],
         [
@@ -272,13 +272,13 @@
     },
     {
       "title": "長沼koyamame → 富良野精靈露台 → 白鬚瀑布 → 旭川。",
-      "city": "札幌 → 長沼 → 富良野 → 美瑛 → 旭川",
+      "city": "長沼 → 富良野 → 美瑛 → 旭川",
       "stay": "旭川 · 飯店待訂",
       "hero": "koyamame",
-      "warning": "咖啡廳以11時場規劃、未確認訂位 · 聖誕樹與餐廳需取捨 · 晚到取消白金支線",
+      "warning": "咖啡廳已確認11時、2人 · 聖誕樹與餐廳需取捨 · 晚到取消白金支線",
       "rows": [
         [
-          "札幌出發",
+          "長沼退房出發",
           "sapporo-extra"
         ],
         [
@@ -389,9 +389,10 @@
       ]
     }
   ];
-  const alerts = {"1":{"6":"冬季纜車末班與風況以當晚公告為準。"},"2":{"4":"排隊不可壓縮15時取車。","8":"15時取車固定，駕照正本＋日文譯本＋護照。","13":"不為夜鳴拉麵趕車。"},"3":{"7":"13時只是規劃目標，當日登記、開放與空位未保證。"},"4":{"4":"15時後不可過鳥居登階。","9":"甜點擇一，未訂位。"},"5":{"1":"11/30加工服務終了公告範圍待確認，不能保證12月可做冰箱貼。","2":"服務確認後才下單，目前未製作、未付款。","3":"官方交付可能1–4小時，不保證14:30能取；延誤須縮短公園。","5":"商店17時關，AKARI款式庫存不保證。","6":"12/16新住宿未訂，不等於原PINN訂單續住。"},"6":{"2":"以11時場為前提、未收到訂位確認；13／15時場須重排。","5":"若冬季行車延誤，取消白金支線，不趕路。","7":"此時通常已天黑，不保證自然光蒂芬妮綠。"},"7":{"2":"12/18動物園保留，但企鵝散步仍未確認開走。","4":"冬季含休息預留4.5–6小時，暴雪可能更久。","5":"飯店未訂，不保證趕上一泊二食晚餐。"},"8":{"4":"15時還車固定，延誤時取消全部加碼。"}};
-  const booked = {1:[2],3:[9],4:[5]};
-  const optionalRows = {3:[10],4:[7,8,9],5:[1,2,3],6:[1,2],8:[2]};
+  const alerts = {"1":{"6":"冬季纜車末班與風況以當晚公告為準。"},"2":{"4":"排隊不可壓縮15時取車。","8":"15時取車固定，駕照正本＋日文譯本＋護照。","13":"不為夜鳴拉麵趕車。"},"3":{"7":"13時只是規劃目標，當日登記、開放與空位未保證。"},"4":{"4":"15時後不可過鳥居登階。","9":"甜點擇一，未訂位。"},"5":{"1":"11/30加工服務終了公告範圍待確認，不能保證12月可做冰箱貼。","2":"服務確認後才下單，目前未製作、未付款。","3":"官方交付可能1–4小時，不保證14:30能取；延誤須縮短公園。","5":"商店17時關，AKARI款式庫存不保證。","6":"瀾山酒店已訂含早；莫埃來後往長沼，雪夜不趕路，22時前入住。"},"6":{"2":"已確認12/17 11:00、2人；先2F報到，最多90分鐘，飲食另計。","5":"若冬季行車延誤，取消白金支線，不趕路。","7":"此時通常已天黑，不保證自然光蒂芬妮綠。"},"7":{"2":"12/18動物園保留，但企鵝散步仍未確認開走。","4":"冬季含休息預留4.5–6小時，暴雪可能更久。","5":"飯店未訂，不保證趕上一泊二食晚餐。"},"8":{"4":"15時還車固定，延誤時取消全部加碼。"}};
+  const booked = {1:[2],2:[13],3:[9],4:[5],5:[6]};
+  const reserved = {2:[1],6:[2]};
+  const optionalRows = {3:[10],4:[7,8,9],5:[1,2,3],8:[2]};
   const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
   const link=(text,href,cls)=>{const n=el('a',cls,text);n.href=href;if(/^https?:/.test(href)){n.target='_blank';n.rel='noopener noreferrer';}return n;};
   const places=window.ITINERARY_PLACES, byId=id=>places.find(p=>p.id===id), reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -441,8 +442,8 @@
     day=number;route=window.ITINERARY_ROUTES.find(d=>d.day===day);const cfg=configs[day-1],data=days[day-1];
     document.title=`北行日記｜12/${11+day} ${cfg.city}`;document.body.dataset.day=String(day);$('.day-hero .eyebrow').textContent=`DAY ${String(day).padStart(2,'0')} — ${data.date}`;$('.day-hero h1').textContent=cfg.title;$('.hero-sub').textContent=data.title;$('.hero-tags').replaceChildren(...[cfg.city,cfg.stay,'時間皆為日本時間'].map(t=>el('span','',t)));
     const ph=byId(cfg.hero)?.photos[0];if(ph){$('#hero-image').src=ph.url;$('#hero-image').alt=`${byId(cfg.hero).name}參考照片，非當日雪況`;$('#hero-source').href=ph.source;$('#hero-source').textContent='圖片來源 ↗';}$('.guardrails p').textContent=cfg.warning;
-    $('.dates').querySelectorAll('a').forEach((a,i)=>{a.href=`#day-${i+1}`;a.title=`12/${12+i} ${configs[i].city}`;a.querySelector('span').textContent=['函館','東室蘭','小樽','札幌','札幌','長沼・旭川','動物園・登別','返台'][i];a.classList.toggle('active',i+1===day);if(i+1===day)a.setAttribute('aria-current','date');else a.removeAttribute('aria-current');});
-    const target=$('#timeline');target.replaceChildren();const used=new Set();rows=data.entries.map((entry,i)=>{const [title,...points]=cfg.rows[i];const ids=points.filter(id=>byId(id)&&!used.has(id));ids.forEach(id=>used.add(id));const optional=(optionalRows[day]||[]).includes(i),isBooked=(booked[day]||[]).includes(i);return {...entry,title,points,ids,key:`day-${day}-stop-${i+1}`,tag:isBooked?'住宿已預訂':((day===5&&[1,2,3].includes(i))||(day===6&&[1,2].includes(i)))?'安排目標／待確認':optional?'彈性／候選':'已排入',kind:isBooked?'booked':optional?'optional':'planned',alert:alerts[day]?.[i]};});
+    $('.dates').querySelectorAll('a').forEach((a,i)=>{a.href=`#day-${i+1}`;a.title=`12/${12+i} ${configs[i].city}`;a.querySelector('span').textContent=['函館','東室蘭','小樽','札幌','札幌・長沼','長沼・旭川','動物園・登別','返台'][i];a.classList.toggle('active',i+1===day);if(i+1===day)a.setAttribute('aria-current','date');else a.removeAttribute('aria-current');});
+    const target=$('#timeline');target.replaceChildren();const used=new Set();rows=data.entries.map((entry,i)=>{const [title,...points]=cfg.rows[i];const ids=points.filter(id=>byId(id)&&!used.has(id));ids.forEach(id=>used.add(id));const optional=(optionalRows[day]||[]).includes(i),isBooked=(booked[day]||[]).includes(i);return {...entry,title,points,ids,key:`day-${day}-stop-${i+1}`,tag:(reserved[day]||[]).includes(i)?'已預約':isBooked?'住宿已預訂':(day===5&&[1,2,3].includes(i))?'安排目標／待確認':optional?'彈性／候選':'已排入',kind:(isBooked||(reserved[day]||[]).includes(i))?'booked':optional?'optional':'planned',alert:alerts[day]?.[i]};});
     rows.forEach((r,i)=>{const article=el('article','timeline-card');article.id=r.key;article.dataset.key=r.key;article.append(el('span','stop-number',String(i+1).padStart(2,'0')));const card=el('div','stop-card'),main=el('div','stop-main'),meta=el('div','stop-meta');meta.append(el('span','stop-time',r.time),badge(r.tag,r.kind));const title=el('div','stop-title'),h=el('h3');const b=el('button','focus-stop',r.title);b.type='button';b.onclick=()=>focusRow(r.key);h.append(b);title.append(h);const p=byId(r.points[0]),point=route.stops.find(p=>p.id===r.points[0]);if(p||point)title.append(link('導航 ↗',p?.maps||`https://www.google.com/maps/search/?api=1&query=${point.lat},${point.lon}`,'navigate'));main.append(meta,title);if(r.alert)main.append(el('p','stop-alert',`注意｜${r.alert}`));card.append(main,details(r.ids,r.html));article.append(card);target.append(article);});
     // Every main-line photo location remains available, even if it is only a pass-through stop.
     const remaining=places.filter(p=>p.days.includes(day)&&route.stops.some(s=>s.id===p.id)&&!used.has(p.id));remaining.forEach(p=>{const c=el('article','extra-card');const m=el('div','stop-main');m.append(badge('沿途／住宿資料','planned'),el('h3','',p.name));c.append(m,details([p.id]));target.append(c);});

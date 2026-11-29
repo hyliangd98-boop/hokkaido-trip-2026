@@ -1,4 +1,4 @@
-/* Daily primary and optional order, synced 2026-11-19; not winter navigation. */
+/* Public travel data synced 2026-11-29; existing source photos retained. */
 window.ITINERARY_ROUTES = [
   {
     "day": 1,
@@ -78,7 +78,7 @@ window.ITINERARY_ROUTES = [
       },
       {
         "id": "yoichiya",
-        "name": "世壱屋函館朝市店",
+        "name": "世壱屋函館駅前店（09:00・2人已預約）",
         "lon": 140.726557,
         "lat": 41.772308,
         "source": "https://www.google.com/maps/search/?api=1&query=%E4%B8%96%E5%A3%B1%E5%B1%8B%20%E5%87%BD%E9%A4%A8%E6%9C%9D%E5%B8%82%E5%BA%97"
@@ -529,10 +529,10 @@ window.ITINERARY_ROUTES = [
       },
       {
         "id": "sapporo-extra",
-        "name": "札幌市區住宿代表點（12/16飯店待訂，非PINN續住確認）",
-        "lat": 43.06717,
-        "lon": 141.35765,
-        "source": "https://pinn-hotel.com/lineup/pinn-test3/"
+        "name": "長沼瀾山酒店（12/16已預訂・含早餐）",
+        "lat": 42.9313057,
+        "lon": 141.726833,
+        "source": "https://maps.app.goo.gl/BaPR8FbK7np5jHgj9"
       }
     ],
     "optional": [
@@ -545,22 +545,21 @@ window.ITINERARY_ROUTES = [
         "source": "https://www.google.com/maps/search/?api=1&query=Alpen%20Snowland%20Bibai%20snowmobile"
       }
     ],
-    "note": "11/19重排：札幌→白色戀人（照片冰箱貼服務待確認、10時受理後等待及取件）→莫埃來商店→札幌。12/16新一晚飯店未訂，不等於PINN已續住。虛線非道路；公園用園區示意位置。"
+    "note": "11/29同步：PINN退房→白色戀人條件式送件取件→莫埃來商店→已訂長沼瀾山酒店。傍晚往長沼暫留冬季1.5–2.5小時，車程待實際導航；虛線僅順序非道路。"
   },
   {
     "day": 6,
     "stops": [
       {
         "id": "sapporo-extra",
-        "name": "札幌市區住宿代表點（12/16飯店待訂，非PINN續住確認）",
-        "lat": 43.06717,
-        "lon": 141.35765,
-        "source": "https://pinn-hotel.com/lineup/pinn-test3/"
+        "name": "長沼瀾山酒店（12/16已預訂・含早餐）",
+        "lat": 42.9313057,
+        "lon": 141.726833,
+        "source": "https://maps.app.goo.gl/BaPR8FbK7np5jHgj9"
       },
       {
         "id": "koyamame",
-        "name": "koyamame roastery（Yabi想去・時段待調整）",
-        "from": "otofuke",
+        "name": "koyamame roastery（12/17 11:00・2人已預約）",
         "lat": 42.9820103,
         "lon": 141.7380305,
         "source": "https://goo.gl/maps/RdkHkToARGoGVkce6"
@@ -644,7 +643,7 @@ window.ITINERARY_ROUTES = [
         "from": "sapporo-extra"
       }
     ],
-    "note": "11/19重排：12/17目標11時咖啡廳→富良野精靈露台→白金／白鬚瀑布→旭川。11時場未取得預約確認；13／15時場不適用本時刻表。聖誕樹與餐廳只為取捨候選，並非全部可完成。冬季可能取消白金支線直接住旭川。"
+    "note": "11/29同步：長沼瀾山酒店→koyamame已預約11:00／2人→精靈露台→白鬚瀑布→旭川。延誤取消白金支線；旭川住宿待訂。虛線非道路導航。"
   },
   {
     "day": 7,

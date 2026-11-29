@@ -1,4 +1,4 @@
-/* Real place reference photos; rights remain with sources. Synced 2026-11-19. */
+/* Public travel data synced 2026-11-29; existing source photos retained. */
 window.ITINERARY_PLACES = [
   {
     "id": "melonpan",
@@ -115,7 +115,7 @@ window.ITINERARY_PLACES = [
     "days": [
       6
     ],
-    "note": "指定日期｜12/17（四），本版以11:00–12:30場為目標，10:30抵達後先2F受付、點餐付款，再入1F。使用者正在自行安排預約，尚未取得成功確認，不能標已預約或已付款。每人¥1,000／90分鐘＋飲食，最多5人；不可連續場次。若最後訂到13時或15時，富良野／美瑛及旭川抵達必須再排，不沿用本版。",
+    "note": "已確認預約｜12/17（四）11:00、2人，最多90分鐘至12:30。目標10:30抵達作停車與找路緩衝，先2F受付、點餐付款，再入1F。每人¥1,000＋飲食；付款狀態未確認。前一晚已住長沼瀾山酒店，勿再由札幌出發。",
     "maps": "https://goo.gl/maps/RdkHkToARGoGVkce6",
     "photos": [
       {
@@ -272,12 +272,12 @@ window.ITINERARY_PLACES = [
   },
   {
     "id": "yoichiya",
-    "name": "世壱屋函館朝市店",
+    "name": "世壱屋函館駅前店（原朝市店）",
     "q": "世壱屋 函館朝市店",
     "days": [
       2
     ],
-    "note": "",
+    "note": "已預約｜12/13（日）09:00、2人，08:50到店；若松町8-16。遲到逾15分鐘未聯絡可能取消；現場點餐，未付款。原函館朝市店現稱駅前店，仍須10時前退房。",
     "maps": "https://www.google.com/maps/search/?api=1&query=%E4%B8%96%E5%A3%B1%E5%B1%8B%20%E5%87%BD%E9%A4%A8%E6%9C%9D%E5%B8%82%E5%BA%97",
     "photos": [
       {

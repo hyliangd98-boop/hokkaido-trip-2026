@@ -15,3 +15,5 @@ body:not(.journey)>main#main{margin-left:206px;margin-right:0;width:calc(100% - 
 @media(max-width:900px){body:not(.journey)>main#main{margin-left:0;width:100%;padding:23px 20px 0}}
 @media(max-width:400px){body:not(.journey)>main#main{padding:18px 13px 0}.site-header{padding-left:13px;padding-right:13px}.hero h1{font-size:30px}.hero-content{padding:23px 18px}.content-section,.source-section,.rental-section{padding:16px}.place-gallery-card{padding:14px}.section-heading{flex-direction:column}.airport time{font-size:28px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+.recent-reading-list dt{font-weight:700;margin-top:1.25rem}.recent-reading-list dd{margin:.4rem 0 1rem;overflow-wrap:anywhere;line-height:1.8}.recent-reading-list a{display:inline-block;margin-top:.25rem}
