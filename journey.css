@@ -16,6 +16,7 @@ body.journey{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 .exploration-content{padding:20px 22px 22px;min-width:0}
 .exploration-content p{font-size:1rem;line-height:1.85;margin:12px 0;overflow-wrap:anywhere}
 .exploration-content .exploration-intro{margin:0 0 22px;color:#607364;font-size:.875rem}
+.exploration-content .exploration-budget{font-size:.875rem;color:#607364;margin:6px 0 12px}
 .exploration-place{padding:22px 0;border-top:1px solid #dfe5dc;min-width:0}
 .exploration-place h4{font-size:1.15rem;line-height:1.5;margin:10px 0 8px;color:#244d45}
 .exploration-place-meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.875rem;color:#607364}
