@@ -1,0 +1,94 @@
+{
+  "tower": [
+    {
+      "file": "assets/exploration/tower-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTgzMzAsInB1ciI6ImJsb2JfaWQifX0=--321c96a7eebb02121e0a466d399d6bf0ed724ef4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/%E2%80%BB%E5%87%BD%E6%96%B0%E6%92%AE%E5%BD%B1%E2%80%BB%E5%B8%82%E9%9B%BB%E6%93%8D%E8%BB%8A%E5%A1%94.jpg",
+      "source": "https://www.hakobura.jp/spots/640",
+      "width": 1100,
+      "height": 731
+    },
+    {
+      "file": "assets/exploration/tower-2.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Nzk3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--9a67a078dc7e3f8640b920cb67ebbc0e4f4a9cba/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/130531G11.jpg",
+      "source": "https://www.hakobura.jp/spots/640",
+      "width": 455,
+      "height": 600
+    },
+    {
+      "file": "assets/exploration/tower-3.webp",
+      "originalUrl": "https://cdn.4travel.jp/img/thumbnails/imk/travelogue_pict/82/71/96/650x_82719650.jpg?updated_at=1723290086",
+      "source": "https://4travel.jp/travelogue/11921250",
+      "width": 650,
+      "height": 487
+    }
+  ],
+  "machisen": [
+    {
+      "file": "assets/exploration/machisen-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzMwMiwicHVyIjoiYmxvYl9pZCJ9fQ==--fd7e39429b3980fef9a7532fd61b562eb1f100b1/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/201012hakobura.jpg",
+      "source": "https://www.hakobura.jp/spots/515",
+      "width": 1100,
+      "height": 825
+    },
+    {
+      "file": "assets/exploration/machisen-2.webp",
+      "originalUrl": "https://hakomachi.com/wp-content/uploads/2025/03/elevator2-601x800.jpg",
+      "source": "https://hakomachi.com/facility/elevator/",
+      "width": 601,
+      "height": 800
+    },
+    {
+      "file": "assets/exploration/machisen-3.webp",
+      "originalUrl": "https://hakomachi.com/wp-content/uploads/2025/11/251105ev12-800x534.jpg",
+      "source": "https://hakomachi.com/facility/elevator/",
+      "width": 800,
+      "height": 534
+    }
+  ],
+  "hase": [
+    {
+      "file": "assets/exploration/hase-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDY4NCwicHVyIjoiYmxvYl9pZCJ9fQ==--444ae28da5cf983a88e3086b283361d7139c01e9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/200805k01.jpg",
+      "source": "https://www.hakobura.jp/spots/70",
+      "width": 1100,
+      "height": 734
+    },
+    {
+      "file": "assets/exploration/hase-2.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDY4MCwicHVyIjoiYmxvYl9pZCJ9fQ==--a8749f921d7b7b77fc9cbb1f4308642a014a2e58/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/200804k38_5f4e4c242fb88.jpg",
+      "source": "https://www.hakobura.jp/spots/70",
+      "width": 800,
+      "height": 534
+    },
+    {
+      "file": "assets/exploration/hase-3.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDY4MSwicHVyIjoiYmxvYl9pZCJ9fQ==--ef901b403f81136567353df059124e60ac49db7f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/200805k10_5f5f4d7aefaa5.jpg",
+      "source": "https://www.hakobura.jp/spots/70",
+      "width": 800,
+      "height": 534
+    }
+  ],
+  "xmas": [
+    {
+      "file": "assets/exploration/xmas-1.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/1022/11022_7_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/event/detail_11022.html",
+      "width": 1100,
+      "height": 732
+    },
+    {
+      "file": "assets/exploration/xmas-2.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/1022/11022_6_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/event/detail_11022.html",
+      "width": 1100,
+      "height": 825
+    },
+    {
+      "file": "assets/exploration/xmas-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/1022/11022_3_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/event/detail_11022.html",
+      "width": 1100,
+      "height": 729
+    }
+  ]
+}

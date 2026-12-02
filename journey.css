@@ -4,3 +4,31 @@ body.journey{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 @media(max-width:900px){.journey .mobile-site-menu{display:block;position:relative}.journey .mobile-site-menu summary{cursor:pointer;list-style:none;font-size:11px}.journey .mobile-site-menu .site-links{position:absolute;right:0;top:24px;z-index:60;background:#fff;padding:16px;width:230px;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #23422e20}.journey .topbar{position:relative;z-index:25}.journey .topbar>div>a{display:none}.journey .preview-label{display:none}.journey .hero-sub{max-width:380px}.journey .trip-notes .night-grid{grid-template-columns:1fr}.journey .mobile-nav button{font-size:11px;min-height:48px}}
 @media(max-width:700px){.journey .hero-sub{max-width:210px;font-size:12px}.journey h1{font-size:30px}.journey .place-description{font-size:12px}.journey .full-source-note{font-size:13px}.journey .section-count{max-width:130px;font-size:10px}.journey .day-hero h1{overflow-wrap:anywhere}.journey .trip-notes>section{padding:16px}.journey .guardrails p{font-size:11px}.journey .badge{font-size:10px}.journey .hero-tags span{font-size:10px}.journey .info-card{padding:17px}.journey .map-selection p,.journey .map-note{font-size:11px}.journey .hero-photo{width:100px}.journey .stop-details summary{padding-top:12px;padding-bottom:12px}}
 @media(max-width:350px){.journey h1{font-size:26px}.journey .hero-photo{width:80px}.journey .section-heading{align-items:start;flex-direction:column}.journey .section-count{max-width:none;text-align:left}}
+
+/* Optional discoveries belong to the departure card and start collapsed. */
+.route-exploration{border-top:1px solid #dfe5dc;color:#244d45;text-align:left;min-width:0}
+.route-exploration>summary{display:flex;align-items:center;gap:12px;min-height:76px;padding:18px 22px;cursor:pointer;list-style:none;font-size:1rem;font-weight:650;background:#f3f6ef}
+.route-exploration>summary::-webkit-details-marker{display:none}
+.route-exploration>summary::after{content:'＋';margin-left:auto;font-size:21px;font-weight:400;flex-shrink:0}
+.route-exploration[open]>summary::after{content:'−'}
+.exploration-summary-sub{display:block;font-size:.875rem;font-weight:400;color:#607364;margin-top:3px}
+.exploration-count{margin-left:auto;white-space:nowrap;font-size:.875rem;font-weight:500}
+.exploration-content{padding:20px 22px 22px;min-width:0}
+.exploration-content p{font-size:1rem;line-height:1.85;margin:12px 0;overflow-wrap:anywhere}
+.exploration-content .exploration-intro{margin:0 0 22px;color:#607364;font-size:.875rem}
+.exploration-place{padding:22px 0;border-top:1px solid #dfe5dc;min-width:0}
+.exploration-place h4{font-size:1.15rem;line-height:1.5;margin:10px 0 8px;color:#244d45}
+.exploration-place-meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.875rem;color:#607364}
+.exploration-place-meta>span:first-child{color:#41674d;font-weight:650}
+.exploration-photos{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,72%);gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:3px 0 12px;margin:16px 0}
+.exploration-photos figure{margin:0;min-width:0;scroll-snap-align:start}
+.exploration-photos a{display:block;border-radius:10px;overflow:hidden;background:#eef1eb}
+.exploration-photos img{display:block;width:100%;height:210px;object-fit:contain}
+.exploration-photos figcaption{font-size:.875rem;color:#607364;line-height:1.65;margin-top:7px;overflow-wrap:anywhere}
+.exploration-content .exploration-practical{padding:12px 14px;border-left:3px solid #9aa98c;background:#f5f7f1;font-size:.875rem}
+.exploration-content .exploration-social,.exploration-content .exploration-footnote{font-size:.875rem;color:#607364}
+.exploration-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
+.exploration-links a{font-size:.875rem;line-height:1.7;text-underline-offset:4px;overflow-wrap:anywhere;padding:4px 0}
+.route-exploration summary:focus-visible,.exploration-photos:focus-visible{outline:3px solid #bc8433;outline-offset:-3px}
+@media(min-width:1500px){.exploration-photos{grid-auto-columns:calc((100% - 24px)/3)}.exploration-photos img{height:165px}}
+@media(max-width:700px){.route-exploration>summary{padding:16px 14px;gap:8px}.exploration-summary-sub{max-width:190px}.exploration-count{font-size:.875rem}.exploration-content{padding:18px 14px}.exploration-photos{grid-auto-columns:88%}.exploration-photos img{height:190px}.exploration-place{padding:20px 0}.exploration-place h4{font-size:1.125rem}}
