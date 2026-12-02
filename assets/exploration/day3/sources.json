@@ -1,0 +1,554 @@
+{
+  "breakfast": [
+    {
+      "file": "assets/exploration/day3/breakfast-1.webp",
+      "originalUrl": "https://img.dormy-hotels.com/static/dmsimg/media/cms/4371703059612/DSC_0549 (1).JPG?w=1280&fit=inside&ext=webp",
+      "source": "https://dormy-hotels.com/dormyinn/hotels/higashimuroran/breakfast/",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day3/breakfast-2.webp",
+      "originalUrl": "https://img.dormy-hotels.com/static/dmsimg/media/cms/8401703059612/DSC_0539 (1).JPG?w=1280&fit=inside&ext=webp",
+      "source": "https://dormy-hotels.com/dormyinn/hotels/higashimuroran/breakfast/",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day3/breakfast-3.webp",
+      "originalUrl": "https://img.dormy-hotels.com/static/dmsimg/media/cms/5291703059612/DSC_0390 (1).jpg?w=640&fit=inside&ext=webp",
+      "source": "https://dormy-hotels.com/dormyinn/hotels/higashimuroran/breakfast/",
+      "width": 640,
+      "height": 426
+    }
+  ],
+  "sculpture": [
+    {
+      "file": "assets/exploration/day3/sculpture-1.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0434/10434_1_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10434.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day3/sculpture-2.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0434/10434_2_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10434.html",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "file": "assets/exploration/day3/sculpture-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0434/10434_3_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10434.html",
+      "width": 960,
+      "height": 720
+    }
+  ],
+  "visitor": [
+    {
+      "file": "assets/exploration/day3/visitor-1.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0429/10429_2_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10429.html",
+      "width": 1000,
+      "height": 665
+    },
+    {
+      "file": "assets/exploration/day3/visitor-2.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0429/10429_1_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10429.html",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day3/visitor-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0429/10429_10_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10429.html",
+      "width": 1000,
+      "height": 563
+    }
+  ],
+  "tofu": [
+    {
+      "file": "assets/exploration/day3/tofu-1.webp",
+      "originalUrl": "https://wakimizunosato.com/cms/wp-content/uploads/2019/01/すごいとうふ-250x250.jpg",
+      "source": "https://wakimizunosato.com/wakimizunosato/",
+      "width": 250,
+      "height": 250
+    },
+    {
+      "file": "assets/exploration/day3/tofu-2.webp",
+      "originalUrl": "https://wakimizunosato.com/wakimizunosato/images/index_shishoku.jpg",
+      "source": "https://wakimizunosato.com/wakimizunosato/",
+      "width": 998,
+      "height": 428
+    },
+    {
+      "file": "assets/exploration/day3/tofu-3.webp",
+      "originalUrl": "https://wakimizunosato.com/wakimizunosato/images/index_wakimizu.jpg",
+      "source": "https://wakimizunosato.com/wakimizunosato/",
+      "width": 998,
+      "height": 580
+    }
+  ],
+  "flower": [
+    {
+      "file": "assets/exploration/day3/flower-1.webp",
+      "originalUrl": "https://www.vill.makkari.lg.jp/resources/output/contents/image/release/99/1278/thumb_1_flower_c.jpg",
+      "source": "https://www.vill.makkari.lg.jp/kanko/kau/michinoeki/",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "file": "assets/exploration/day3/flower-2.webp",
+      "originalUrl": "https://www.vill.makkari.lg.jp/resources/output/contents/image/release/99/1278/thumb_1_fcnai.jpg",
+      "source": "https://www.vill.makkari.lg.jp/kanko/kau/michinoeki/",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "file": "assets/exploration/day3/flower-3.webp",
+      "originalUrl": "https://www.vill.makkari.lg.jp/resources/output/contents/image/release/99/1278/thumb_1_fcnai2.jpg",
+      "source": "https://www.vill.makkari.lg.jp/kanko/kau/michinoeki/",
+      "width": 160,
+      "height": 160
+    }
+  ],
+  "distill": [
+    {
+      "file": "assets/exploration/day3/distill-1.webp",
+      "originalUrl": "https://niseko-distillery.com/wp/wp-content/uploads/2024/03/01-1024x622.jpg",
+      "source": "https://niseko-distillery.com/ja/",
+      "width": 1000,
+      "height": 607
+    },
+    {
+      "file": "assets/exploration/day3/distill-2.webp",
+      "originalUrl": "https://niseko-distillery.com/wp/wp-content/uploads/2024/03/02-1024x622.jpg",
+      "source": "https://niseko-distillery.com/ja/",
+      "width": 1000,
+      "height": 607
+    },
+    {
+      "file": "assets/exploration/day3/distill-3.webp",
+      "originalUrl": "https://niseko-distillery.com/wp/wp-content/uploads/2024/03/03-1024x622.jpg",
+      "source": "https://niseko-distillery.com/ja/",
+      "width": 1000,
+      "height": 607
+    }
+  ],
+  "fujii": [
+    {
+      "file": "assets/exploration/day3/fujii-1.webp",
+      "originalUrl": "https://sweets-fujii.com/wp_sweetfujii/wp-content/themes/sweetsfujiiTheme/images/top/img01.jpg",
+      "source": "https://sweets-fujii.com/",
+      "width": 300,
+      "height": 310
+    },
+    {
+      "file": "assets/exploration/day3/fujii-2.webp",
+      "originalUrl": "https://sweets-fujii.com/wp_sweetfujii/wp-content/uploads/2023/03/1126_4444-194x194.jpg",
+      "source": "https://sweets-fujii.com/",
+      "width": 194,
+      "height": 194
+    },
+    {
+      "file": "assets/exploration/day3/fujii-3.webp",
+      "originalUrl": "https://sweets-fujii.com/wp_sweetfujii/wp-content/uploads/2021/02/s_hangetsu_img-194x194.jpg",
+      "source": "https://sweets-fujii.com/",
+      "width": 194,
+      "height": 194
+    }
+  ],
+  "sprout": [
+    {
+      "file": "assets/exploration/day3/sprout-1.webp",
+      "originalUrl": "https://sprout-project.com/sprout_detail/wp-content/uploads/2021/08/img-rosting-4-1-uai-258x172.jpg",
+      "source": "https://sprout-project.com/cafe",
+      "width": 258,
+      "height": 172
+    },
+    {
+      "file": "assets/exploration/day3/sprout-2.webp",
+      "originalUrl": "https://d2wk8ab0462hyq.cloudfront.net/news/_lightbox/sprout-inside.jpg",
+      "source": "https://www.kiniseko.com/ja/news/sprout-cafe-yukiko-touge-interview",
+      "width": 1000,
+      "height": 751
+    },
+    {
+      "file": "assets/exploration/day3/sprout-3.webp",
+      "originalUrl": "https://tblg.k-img.com/restaurant/images/Rvw/183022/640x640_rect_5e248c7b95b55d84ce446a6661de247b.jpg",
+      "source": "https://tabelog.com/en/hokkaido/A0106/A010603/1029071/",
+      "width": 640,
+      "height": 640
+    }
+  ],
+  "308": [
+    {
+      "file": "assets/exploration/day3/308-1.webp",
+      "originalUrl": "https://cdn.hanazononiseko.com/uploads/integral/image/file/1201/edge_image.jpg",
+      "source": "https://hanazononiseko.com/ja/winter/resort/restaurants",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day3/308-2.webp",
+      "originalUrl": "https://cdn.hanazononiseko.com/uploads/integral/image/file/1202/cafe_308.jpg",
+      "source": "https://hanazononiseko.com/ja/winter/resort/restaurants",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day3/308-3.webp",
+      "originalUrl": "https://cdn.hanazononiseko.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaVkwIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--f604c0a8390b0eae6fbbaa795c6b04de1688c221/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdERG9MWm05eWJXRjBPZ2xxY0dWbk9oUnpZVzF3YkdsdVoxOW1ZV04wYjNKSklnbzBPakk2TUFZNkJrVlVPZ3B6ZEhKcGNGUTZEbWx1ZEdWeWJHRmpaVWtpQ1VwUVJVY0dPd2hVT2c5amIyeHZjbk53WVdObFNTSUpjMUpIUWdZN0NGUTZESEYxWVd4cGRIbHBWVG9VY21WemFYcGxYM1J2WDJ4cGJXbDBXd2RwQWlBRGFRSWdBdz09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--b15f97856acf12144fb526267079018b0501020c/hana1-cafe.jpg",
+      "source": "https://hanazononiseko.com/ja/winter/resort/restaurants",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "nikka": [
+    {
+      "file": "assets/exploration/day3/nikka-1.webp",
+      "originalUrl": "https://www.nikka.com/distilleries/yoichi/visit/guide/img/guide_img_b01.webp",
+      "source": "https://www.nikka.com/distilleries/yoichi/visit/guide/",
+      "width": 864,
+      "height": 684
+    },
+    {
+      "file": "assets/exploration/day3/nikka-2.webp",
+      "originalUrl": "https://www.nikka.com/distilleries/yoichi/visit/guide/img/guide_img_b02.webp",
+      "source": "https://www.nikka.com/distilleries/yoichi/visit/guide/",
+      "width": 864,
+      "height": 653
+    },
+    {
+      "file": "assets/exploration/day3/nikka-3.webp",
+      "originalUrl": "https://www.nikka.com/distilleries/yoichi/visit/guide/img/guide_img_b03.webp",
+      "source": "https://www.nikka.com/distilleries/yoichi/visit/guide/",
+      "width": 864,
+      "height": 653
+    }
+  ],
+  "kino": [
+    {
+      "file": "assets/exploration/day3/kino-1.webp",
+      "originalUrl": "https://www.kinoko-oukoku.com/_share/images/shop-niki-img01.jpg",
+      "source": "https://www.kinoko-oukoku.com/shopinfo/shop_niki/",
+      "width": 608,
+      "height": 360
+    },
+    {
+      "file": "assets/exploration/day3/kino-2.webp",
+      "originalUrl": "https://www.kinoko-oukoku.com/_share/images/shop-niki-img03.jpg",
+      "source": "https://www.kinoko-oukoku.com/shopinfo/shop_niki/",
+      "width": 608,
+      "height": 360
+    },
+    {
+      "file": "assets/exploration/day3/kino-3.webp",
+      "originalUrl": "https://www.kinoko-oukoku.com/_share/images/shop-niki-img04.jpg",
+      "source": "https://www.kinoko-oukoku.com/shopinfo/shop_niki/",
+      "width": 608,
+      "height": 360
+    }
+  ],
+  "kaki": [
+    {
+      "file": "assets/exploration/day3/kaki-1.webp",
+      "originalUrl": "https://yoichi-kankoukyoukai.com/wp-content/uploads/2021/12/foodfish01_2.webp",
+      "source": "https://yoichi-kankoukyoukai.com/spot_food/%E6%B5%B7%E9%AE%AE%E3%83%BB%E5%AF%BF%E5%8F%B8/",
+      "width": 640,
+      "height": 426
+    },
+    {
+      "file": "assets/exploration/day3/kaki-2.webp",
+      "originalUrl": "https://yoichi-kankoukyoukai.com/wp-content/uploads/2021/12/foodfish01_1.webp",
+      "source": "https://yoichi-kankoukyoukai.com/spot_food/%E6%B5%B7%E9%AE%AE%E3%83%BB%E5%AF%BF%E5%8F%B8/",
+      "width": 640,
+      "height": 426
+    },
+    {
+      "file": "assets/exploration/day3/kaki-3.webp",
+      "originalUrl": "https://tabikura-bike.com/wp-content/uploads/2019/05/P1050149-800x600.jpg",
+      "source": "https://tabikura-bike.com/archives/2448",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "blue": [
+    {
+      "file": "assets/exploration/day3/blue-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2024/11/PSX_20201101_171815-1.jpg",
+      "source": "https://otaru.gr.jp/citizen/winter-bluecanal-2026",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "assets/exploration/day3/blue-2.webp",
+      "originalUrl": "https://tripbowl.net/wp-content/uploads/2023/01/bb6121d9506ef1ba08c4801042eb87d4.jpg",
+      "source": "https://tripbowl.net/otaru_aonounga-sonwstory/",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day3/blue-3.webp",
+      "originalUrl": "https://view.japan-web-magazine.com/wp-content/uploads/2024/02/otaru-winter-night-snow-hokkaido-japan.jpg",
+      "source": "https://view.japan-web-magazine.com/otaru-winter-night-snow-hokkaido-japan",
+      "width": 1000,
+      "height": 667
+    }
+  ],
+  "temiya": [
+    {
+      "file": "assets/exploration/day3/temiya-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2020/11/PSX_20200519_212036-1144x800.jpg",
+      "source": "https://otaru.gr.jp/shop/temiya-line",
+      "width": 1000,
+      "height": 699
+    },
+    {
+      "file": "assets/exploration/day3/temiya-2.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2020/11/adbec6ded45853efd83004ddd3905769-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/temiya-line",
+      "width": 490,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day3/temiya-3.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2020/11/PSX_20180516_084917-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/temiya-line",
+      "width": 490,
+      "height": 400
+    }
+  ],
+  "denuki": [
+    {
+      "file": "assets/exploration/day3/denuki-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/7c5a2a3e341156bd585b9ee02b98b62a-1144x800.jpg",
+      "source": "https://otaru.gr.jp/shop/denuki-koji",
+      "width": 1000,
+      "height": 699
+    },
+    {
+      "file": "assets/exploration/day3/denuki-2.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2020/06/9b0430f85dc3a2c8bb3cbd8b1ce0f52b-490x400.jpeg",
+      "source": "https://otaru.gr.jp/shop/denuki-koji",
+      "width": 490,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day3/denuki-3.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/9c9ab0f4f21a9479beecbbbb55eabc5d-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/denuki-koji",
+      "width": 490,
+      "height": 400
+    }
+  ],
+  "beer": [
+    {
+      "file": "assets/exploration/day3/beer-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2026/03/1E6A2312-1144x800.jpeg",
+      "source": "https://otaru.gr.jp/shop/otarubeer",
+      "width": 1000,
+      "height": 699
+    },
+    {
+      "file": "assets/exploration/day3/beer-2.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2022/11/ac8037b0dd2e3221364c8ca2828e909c-1-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/otarubeer",
+      "width": 490,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day3/beer-3.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2022/11/9b084fc542be27ec4af4408089358d44-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/otarubeer",
+      "width": 490,
+      "height": 400
+    }
+  ],
+  "sanko": [
+    {
+      "file": "assets/exploration/day3/sanko-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/5136d89c0c5cf32ba49b52f3436a4b95.jpg",
+      "source": "https://otaru.gr.jp/shop/newsanko",
+      "width": 998,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day3/sanko-2.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/fc6e0609bce9f5ccf276164abfd586fb-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/newsanko",
+      "width": 490,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day3/sanko-3.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2020/06/9f03c429d4f1f75602ff3317f5595f11-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/newsanko",
+      "width": 490,
+      "height": 400
+    }
+  ],
+  "toyastation": [
+    {
+      "file": "assets/exploration/day3/toyastation-1.webp",
+      "originalUrl": "https://img.michinoeki-toyako.jp/7437/m/0860572b4ac0e437b99de08a219ae10c.jpg",
+      "source": "https://michinoeki-toyako.jp/",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "file": "assets/exploration/day3/toyastation-2.webp",
+      "originalUrl": "https://cdn.4travel.jp/img/thumbnails/imk/tips_pict/19/07/41/650x450_19074111.jpg?updated_at=1671712772",
+      "source": "https://4travel.jp/dm_shisetsu/10914721",
+      "width": 650,
+      "height": 450
+    },
+    {
+      "file": "assets/exploration/day3/toyastation-3.webp",
+      "originalUrl": "https://cdn.jalan.jp/jalan/img/5/kuchikomi/5175/KL/9b114_0005175926_3.JPG",
+      "source": "https://www.jalan.net/kankou/spt_guide000000185479/",
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "waka": [
+    {
+      "file": "assets/exploration/day3/waka-1.webp",
+      "originalUrl": "https://www.wakasaimo.com/content/uploads/2018/06/hero_shop_toyakohonten_jp_pc.jpg",
+      "source": "https://www.wakasaimo.com/shop/toyakohonten/",
+      "width": 1000,
+      "height": 286
+    },
+    {
+      "file": "assets/exploration/day3/waka-2.webp",
+      "originalUrl": "https://www.wakasaimo.com/content/uploads/2018/06/8022dd346e65697393a9969d9c99f262.jpg",
+      "source": "https://www.wakasaimo.com/shop/toyakohonten/",
+      "width": 1000,
+      "height": 286
+    },
+    {
+      "file": "assets/exploration/day3/waka-3.webp",
+      "originalUrl": "https://www.wakasaimo.com/content/uploads/2018/06/shop_imoten_001_pc.jpg",
+      "source": "https://www.wakasaimo.com/shop/toyakohonten/",
+      "width": 930,
+      "height": 450
+    }
+  ],
+  "milk": [
+    {
+      "file": "assets/exploration/day3/milk-1.webp",
+      "originalUrl": "https://niseko-takahashi.jp/images/standard1.jpg",
+      "source": "https://niseko-takahashi.jp/milkkobo",
+      "width": 360,
+      "height": 300
+    },
+    {
+      "file": "assets/exploration/day3/milk-2.webp",
+      "originalUrl": "https://niseko-takahashi.jp/images/puddong2021.jpg",
+      "source": "https://niseko-takahashi.jp/milkkobo",
+      "width": 1000,
+      "height": 833
+    },
+    {
+      "file": "assets/exploration/day3/milk-3.webp",
+      "originalUrl": "https://niseko-takahashi.jp/images/mozzarella.jpg",
+      "source": "https://niseko-takahashi.jp/milkkobo",
+      "width": 1000,
+      "height": 833
+    }
+  ],
+  "farmcafe": [
+    {
+      "file": "assets/exploration/day3/farmcafe-1.webp",
+      "originalUrl": "https://tblg.k-img.com/restaurant/images/Rvw/311471/640x640_rect_b0a08ec988d7cbb505bbbda4457bcbf7.jpg",
+      "source": "https://tabelog.com/hokkaido/A0108/A010801/1001086/dtlrvwlst/B510954402/",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "assets/exploration/day3/farmcafe-2.webp",
+      "originalUrl": "https://tblg.k-img.com/restaurant/images/Rvw/99548/640x640_rect_99548920.jpg",
+      "source": "https://tabelog.com/hokkaido/A0108/A010801/1001086/dtlrvwlst/B393728387/",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "assets/exploration/day3/farmcafe-3.webp",
+      "originalUrl": "https://img.gototravel.tw/flickr/28880787337_3aab86bb8c_z.jpg",
+      "source": "https://gototravel.tw/toya-lake-hill-farm/",
+      "width": 640,
+      "height": 481
+    }
+  ],
+  "museum": [
+    {
+      "file": "assets/exploration/day3/museum-1.webp",
+      "originalUrl": "https://www.town.kutchan.hokkaido.jp/image/contents/373/66921/4pic.jpg",
+      "source": "https://www.town.kutchan.hokkaido.jp/culture-sports/ogawara-museum/",
+      "width": 658,
+      "height": 480
+    },
+    {
+      "file": "assets/exploration/day3/museum-2.webp",
+      "originalUrl": "https://assets.experienceniseko.com/events/Shu-Ogawara-Museum.JPG",
+      "source": "https://www.experienceniseko.com/news/art-and-culture-in-niseko",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "assets/exploration/day3/museum-3.webp",
+      "originalUrl": "https://www.pilotfree.com/wp-content/uploads/2010/02/pilot_ogawara_01.jpg",
+      "source": "https://www.pilotfree.com/guide/museum/ogawara/",
+      "width": 590,
+      "height": 390
+    }
+  ],
+  "lupicia": [
+    {
+      "file": "assets/exploration/day3/lupicia-1.webp",
+      "originalUrl": "https://cdn.prod.website-files.com/56305227b3dab6091662995d/58490367cc0609fc73a6141e_lupicia_boutique.jpg",
+      "source": "https://www.mnkniseko.com/posts/5-reasons-to-visit-lupicia",
+      "width": 1000,
+      "height": 578
+    },
+    {
+      "file": "assets/exploration/day3/lupicia-2.webp",
+      "originalUrl": "https://blog-imgs-170.fc2.com/l/a/n/lanchonete1er/20231117111041077.jpeg",
+      "source": "https://hokkaidista.fc2.net/blog-entry-369.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day3/lupicia-3.webp",
+      "originalUrl": "https://livedoor.blogimg.jp/sapporotimes/imgs/b/6/b638c101.jpg",
+      "source": "https://sapporoyard.com/archives/3182360.html",
+      "width": 1000,
+      "height": 750
+    }
+  ],
+  "deli": [
+    {
+      "file": "assets/exploration/day3/deli-1.webp",
+      "originalUrl": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2022/09/29/2248/CTSPH-P0325-Hokkaido-Cheeseecake.jpg/CTSPH-P0325-Hokkaido-Cheeseecake.4x3.jpg?imwidth=1000",
+      "source": "https://www.hyatt.com/park-hyatt/ja-JP/ctsph-park-hyatt-niseko-hanazono/dining/deli",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day3/deli-2.webp",
+      "originalUrl": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2020/02/26/0428/Park-Hyatt-Niseko-Hanazono-P033-Deli.jpg/Park-Hyatt-Niseko-Hanazono-P033-Deli.16x9.jpg?imwidth=1000",
+      "source": "https://www.hyatt.com/park-hyatt/ja-JP/ctsph-park-hyatt-niseko-hanazono/dining/deli",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day3/deli-3.webp",
+      "originalUrl": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2026/08/25/2251/CTSPH-P0830-Deli-Php-Short-Cake.jpg/CTSPH-P0830-Deli-Php-Short-Cake.16x9.jpg?imwidth=1000",
+      "source": "https://www.hyatt.com/park-hyatt/ja-JP/ctsph-park-hyatt-niseko-hanazono/dining/deli",
+      "width": 1000,
+      "height": 563
+    }
+  ]
+}
