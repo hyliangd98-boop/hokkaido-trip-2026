@@ -90,5 +90,166 @@
       "width": 1100,
       "height": 729
     }
+  ],
+  "airport-shop": [
+    {
+      "file": "assets/exploration/airport-shop-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODkyMiwicHVyIjoiYmxvYl9pZCJ9fQ==--84403a65fb4739be27ef9f4974b2bf39941728fa/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/20220105G01.jpg",
+      "source": "https://www.hakobura.jp/spots/785",
+      "width": 1100,
+      "height": 825
+    },
+    {
+      "file": "assets/exploration/airport-shop-2.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODkxOCwicHVyIjoiYmxvYl9pZCJ9fQ==--c054b6c6597ce05257f2639a80dc6efda03e4254/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/220517k2.jpg",
+      "source": "https://www.hakobura.jp/spots/785",
+      "width": 800,
+      "height": 534
+    },
+    {
+      "file": "assets/exploration/airport-shop-3.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODkxOSwicHVyIjoiYmxvYl9pZCJ9fQ==--2dada23ae79b8d9c4a11a8980dbeb82754311f1c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/20220105G02.jpg",
+      "source": "https://www.hakobura.jp/spots/785",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "hakoviva": [
+    {
+      "file": "assets/exploration/hakoviva-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE5ODUsInB1ciI6ImJsb2JfaWQifX0=--f6109e727288e87eb26facd735ea2bff42d36870/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/191211M01-thumb-500x333-47285.jpg",
+      "source": "https://www.hakobura.jp/features/99",
+      "width": 1100,
+      "height": 733
+    },
+    {
+      "file": "assets/exploration/hakoviva-2.webp",
+      "originalUrl": "https://hakoviva.com/hakowp/wp-content/themes/hakoviva_v1.1/images/index_image2_1.jpg",
+      "source": "https://hakoviva.com/",
+      "width": 640,
+      "height": 429
+    },
+    {
+      "file": "assets/exploration/hakoviva-3.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjE5NzAsInB1ciI6ImJsb2JfaWQifX0=--74f29a648317048ca444713209307a5f6b738bc8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxMjAwLG51bGxdfSwicHVyIjoidmFyaWF0aW9uIn19--a2af0175224e5d621512963c73ca7f5c049a3c4b/191211M02-thumb-500x333-47288.jpg",
+      "source": "https://www.hakobura.jp/features/99",
+      "width": 500,
+      "height": 333
+    }
+  ],
+  "umezu": [
+    {
+      "file": "assets/exploration/umezu-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTc0MzAsInB1ciI6ImJsb2JfaWQifX0=--92d976ff83523fb11f47af36f75e0861ca142904/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/%E2%80%BB%E5%87%BD%E6%96%B0%E6%92%AE%E5%BD%B1%E2%80%BB%E6%97%A7%E6%A2%85%E6%B4%A5%E5%95%86%E5%BA%97%EF%BC%88%E3%81%AF%E3%81%93%E3%81%A0%E3%81%A6%E5%B7%A5%E8%8A%B8%E8%88%8E%EF%BC%89.jpg",
+      "source": "https://www.hakobura.jp/spots/645",
+      "width": 1100,
+      "height": 731
+    },
+    {
+      "file": "assets/exploration/umezu-2.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNSwicHVyIjoiYmxvYl9pZCJ9fQ==--7b1cc557451f42c7d0cb1616caa2ac503081768a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/140304j03.jpg",
+      "source": "https://www.hakobura.jp/spots/645",
+      "width": 800,
+      "height": 534
+    },
+    {
+      "file": "assets/exploration/umezu-3.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODAwNiwicHVyIjoiYmxvYl9pZCJ9fQ==--dc1253b7e6384c6a5eb9d93b53db6e7a0ab082a6/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/140304j02.jpg",
+      "source": "https://www.hakobura.jp/spots/645",
+      "width": 800,
+      "height": 534
+    }
+  ],
+  "marina": [
+    {
+      "file": "assets/exploration/marina-1.webp",
+      "originalUrl": "https://luckypierrot.jp/wp-content/uploads/2016/03/3df0cea454dacf316c8b18373911a638-1024x380.jpg",
+      "source": "https://luckypierrot.jp/shop/marina/",
+      "width": 1024,
+      "height": 380
+    },
+    {
+      "file": "assets/exploration/marina-2.webp",
+      "originalUrl": "https://luckypierrot.jp/wp-content/uploads/2016/03/21f97b55a99c01e35fb237fd1bf0886a.jpg",
+      "source": "https://luckypierrot.jp/shop/marina/",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/marina-3.webp",
+      "originalUrl": "https://luckypierrot.jp/wp-content/uploads/2016/03/b5363b1ea204b2d563231e964e1ea757.jpg",
+      "source": "https://luckypierrot.jp/shop/marina/",
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "nijukken": [
+    {
+      "file": "assets/exploration/nijukken-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzE2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--3957885a364613aeea6050a369006a6613e39ad9/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/20200829MT061A3463.jpg",
+      "source": "https://www.hakobura.jp/spots/487",
+      "width": 1100,
+      "height": 733
+    },
+    {
+      "file": "assets/exploration/nijukken-2.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzE2MiwicHVyIjoiYmxvYl9pZCJ9fQ==--878fe11faf19c3836d439b83bf1622d2d3e50369/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/20200827MT062A3060.jpg",
+      "source": "https://www.hakobura.jp/spots/487",
+      "width": 800,
+      "height": 533
+    },
+    {
+      "file": "assets/exploration/nijukken-3.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzE2MywicHVyIjoiYmxvYl9pZCJ9fQ==--fb9a6df8ac2b3ffbc730bc88d9553f7096cedc31/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/20200828MT063A3299.jpg",
+      "source": "https://www.hakobura.jp/spots/487",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "summit-cafe": [
+    {
+      "file": "assets/exploration/summit-cafe-1.webp",
+      "originalUrl": "https://334.co.jp/wp-content/themes/rw334_2025/resource/img/restaurant/restop_genova.jpg",
+      "source": "https://334.co.jp/restaurant/",
+      "width": 530,
+      "height": 184
+    },
+    {
+      "file": "assets/exploration/summit-cafe-2.webp",
+      "originalUrl": "https://334.co.jp/wp-content/themes/rw334_2025/resource/img/restaurant/restop_legato02.jpg",
+      "source": "https://334.co.jp/restaurant/",
+      "width": 530,
+      "height": 184
+    },
+    {
+      "file": "assets/exploration/summit-cafe-3.webp",
+      "originalUrl": "https://334.co.jp/wp-content/themes/rw334_2025/resource/img/restaurant/restop_sidemain.jpg",
+      "source": "https://334.co.jp/restaurant/",
+      "width": 266,
+      "height": 156
+    }
+  ],
+  "station-lights": [
+    {
+      "file": "assets/exploration/station-lights-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA0NjU4LCJwdXIiOiJibG9iX2lkIn19--8b007a9d060d9746c3e6ed51ef071a815dc7743c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/img_illumination-eki_01_1440x960.jpg",
+      "source": "https://www.hakobura.jp/events/205",
+      "width": 1100,
+      "height": 733
+    },
+    {
+      "file": "assets/exploration/station-lights-2.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA0NjU5LCJwdXIiOiJibG9iX2lkIn19--b91ceec123226f823bd895cce12965b64d0c9215/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/img_illumination-eki_02_1440x960-1.jpg",
+      "source": "https://www.hakobura.jp/events/205",
+      "width": 1100,
+      "height": 733
+    },
+    {
+      "file": "assets/exploration/station-lights-3.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA0NjY4LCJwdXIiOiJibG9iX2lkIn19--bdf6f592b807091acb579850449b0a36c9e219a7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/img_illumination-daimon_03_1440x960.jpg",
+      "source": "https://www.hakobura.jp/events/205",
+      "width": 1100,
+      "height": 733
+    }
   ]
 }
