@@ -1,0 +1,462 @@
+{
+  "sandria": [
+    {
+      "file": "assets/exploration/day5/sandria-1.webp",
+      "originalUrl": "https://www.s-sandwich.com/img/ph_honten.jpg",
+      "source": "https://www.s-sandwich.com/",
+      "width": 1000,
+      "height": 570
+    },
+    {
+      "file": "assets/exploration/day5/sandria-2.webp",
+      "originalUrl": "https://www.s-sandwich.com/_syswp/wp-content/uploads/2022/03/tri_egg-1-640x564.jpg",
+      "source": "https://www.s-sandwich.com/",
+      "width": 640,
+      "height": 564
+    },
+    {
+      "file": "assets/exploration/day5/sandria-3.webp",
+      "originalUrl": "https://www.s-sandwich.com/_syswp/wp-content/uploads/2022/03/tri_azuki-whip-640x564.jpg",
+      "source": "https://www.s-sandwich.com/",
+      "width": 640,
+      "height": 564
+    }
+  ],
+  "market": [
+    {
+      "file": "assets/exploration/day5/market-1.webp",
+      "originalUrl": "https://www.sapporo.travel/cms/wp-content/uploads/2013/05/①-1200x900.jpg",
+      "source": "https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day5/market-2.webp",
+      "originalUrl": "https://www.sapporo.travel/cms/wp-content/uploads/2020/10/jogai_mvslides_2.jpg",
+      "source": "https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "file": "assets/exploration/day5/market-3.webp",
+      "originalUrl": "https://www.sapporo.travel/cms/wp-content/uploads/2020/10/jogai_mvslides_3.jpg",
+      "source": "https://www.sapporo.travel/spot/facility/sapporo_central_wholesale_market/",
+      "width": 1000,
+      "height": 500
+    }
+  ],
+  "clock": [
+    {
+      "file": "assets/exploration/day5/clock-1.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/facility/uploads/06_clocktower_02.jpg",
+      "source": "https://www.shiroikoibitopark.jp/facility/time-tower.html",
+      "width": 1000,
+      "height": 614
+    },
+    {
+      "file": "assets/exploration/day5/clock-2.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/facility/uploads/06_clocktower_01.jpg",
+      "source": "https://www.shiroikoibitopark.jp/facility/time-tower.html",
+      "width": 486,
+      "height": 730
+    },
+    {
+      "file": "assets/exploration/day5/clock-3.webp",
+      "originalUrl": "https://cdn.4travel.jp/img/tcs/t/tips/pict/src/108/776/src_10877666.jpg?updated_at=1365941788",
+      "source": "https://4travel.jp/dm_shisetsu_tips/10615494",
+      "width": 637,
+      "height": 850
+    }
+  ],
+  "factory": [
+    {
+      "file": "assets/exploration/day5/factory-1.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/facility/uploads/shiroikoibito-factory1.jpg",
+      "source": "https://www.shiroikoibitopark.jp/facility/chocotopia-factory.html",
+      "width": 1000,
+      "height": 614
+    },
+    {
+      "file": "assets/exploration/day5/factory-2.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/facility/uploads/shiroikoibito-factory3.jpg",
+      "source": "https://www.shiroikoibitopark.jp/facility/chocotopia-factory.html",
+      "width": 1000,
+      "height": 614
+    },
+    {
+      "file": "assets/exploration/day5/factory-3.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/facility/uploads/shiroikoibito-factory2.jpg",
+      "source": "https://www.shiroikoibitopark.jp/facility/chocotopia-factory.html",
+      "width": 1000,
+      "height": 614
+    }
+  ],
+  "workshop": [
+    {
+      "file": "assets/exploration/day5/workshop-1.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/facility/uploads/dream-kitchen1.jpg",
+      "source": "https://www.shiroikoibitopark.jp/facility/dream-kitchen.html",
+      "width": 1000,
+      "height": 614
+    },
+    {
+      "file": "assets/exploration/day5/workshop-2.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/assets/images/facility/eria006.jpg",
+      "source": "https://www.shiroikoibitopark.jp/facility/dream-kitchen.html",
+      "width": 300,
+      "height": 200
+    },
+    {
+      "file": "assets/exploration/day5/workshop-3.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/assets/images/facility/eria005.jpg",
+      "source": "https://www.shiroikoibitopark.jp/facility/dream-kitchen.html",
+      "width": 300,
+      "height": 200
+    }
+  ],
+  "curry": [
+    {
+      "file": "assets/exploration/day5/curry-1.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/02_entrepot_1.jpg",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/entrepot/",
+      "width": 1000,
+      "height": 665
+    },
+    {
+      "file": "assets/exploration/day5/curry-2.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/3ae180e0fb29f2ace0771ca357e1fdbd.jpg",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/entrepot/",
+      "width": 1000,
+      "height": 615
+    },
+    {
+      "file": "assets/exploration/day5/curry-3.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/33ffae0206d3c7cd1aadac09875e5e96.jpg",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/entrepot/",
+      "width": 1000,
+      "height": 614
+    }
+  ],
+  "butler": [
+    {
+      "file": "assets/exploration/day5/butler-1.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/04_butlerswharf_3.jpg",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/butlers-wharf/",
+      "width": 1000,
+      "height": 614
+    },
+    {
+      "file": "assets/exploration/day5/butler-2.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/4fff7f4aac52f5fecdfe436f9a030844_8.jpg",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/butlers-wharf/",
+      "width": 1000,
+      "height": 615
+    },
+    {
+      "file": "assets/exploration/day5/butler-3.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/1d7d2f3cc4b5ba23878e3f8bec508a5e.jpg",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/butlers-wharf/",
+      "width": 1000,
+      "height": 615
+    }
+  ],
+  "oxford": [
+    {
+      "file": "assets/exploration/day5/oxford-1.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/shop_oxford_2.jpg",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/lounge/",
+      "width": 1000,
+      "height": 614
+    },
+    {
+      "file": "assets/exploration/day5/oxford-2.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/shop_oxford_02.jpg",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/lounge/",
+      "width": 1000,
+      "height": 614
+    },
+    {
+      "file": "assets/exploration/day5/oxford-3.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/shop_oxford_1.jpg",
+      "source": "https://www.shiroikoibitopark.jp/restaurant/lounge/",
+      "width": 1000,
+      "height": 614
+    }
+  ],
+  "piccadilly": [
+    {
+      "file": "assets/exploration/day5/piccadilly-1.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/shop-piccadilly_4.jpg",
+      "source": "https://www.shiroikoibitopark.jp/shop/shop-piccadilly/",
+      "width": 1000,
+      "height": 614
+    },
+    {
+      "file": "assets/exploration/day5/piccadilly-2.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/shop-piccadilly_5.jpg",
+      "source": "https://www.shiroikoibitopark.jp/shop/shop-piccadilly/",
+      "width": 1000,
+      "height": 614
+    },
+    {
+      "file": "assets/exploration/day5/piccadilly-3.webp",
+      "originalUrl": "https://www.shiroikoibitopark.jp/uploads/shop-piccadilly_2.jpg",
+      "source": "https://www.shiroikoibitopark.jp/shop/shop-piccadilly/",
+      "width": 1000,
+      "height": 614
+    }
+  ],
+  "okameya": [
+    {
+      "file": "assets/exploration/day5/okameya-1.webp",
+      "originalUrl": "https://www.okameya.jp/images/main.jpg",
+      "source": "https://www.okameya.jp/",
+      "width": 1000,
+      "height": 375
+    },
+    {
+      "file": "assets/exploration/day5/okameya-2.webp",
+      "originalUrl": "https://www.okameya.jp/images/top-howto.jpg",
+      "source": "https://www.okameya.jp/",
+      "width": 890,
+      "height": 550
+    },
+    {
+      "file": "assets/exploration/day5/okameya-3.webp",
+      "originalUrl": "https://www.okameya.jp/images/top-aboutus.jpg",
+      "source": "https://www.okameya.jp/",
+      "width": 890,
+      "height": 500
+    }
+  ],
+  "royce": [
+    {
+      "file": "assets/exploration/day5/royce-1.webp",
+      "originalUrl": "https://www.royce.com/images/brand/ainosato_1.jpg",
+      "source": "https://www.royce.com/brand/shop/detail/?no=105",
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day5/royce-2.webp",
+      "originalUrl": "https://www.royce.com/images/brand/ainosato_2.jpg",
+      "source": "https://www.royce.com/brand/shop/detail/?no=105",
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day5/royce-3.webp",
+      "originalUrl": "https://www.royce.com/images/brand/105_3sd.jpg",
+      "source": "https://www.royce.com/brand/shop/detail/?no=105",
+      "width": 600,
+      "height": 400
+    }
+  ],
+  "pyramid": [
+    {
+      "file": "assets/exploration/day5/pyramid-1.webp",
+      "originalUrl": "https://moerenumapark.jp/control-panel/wp-content/uploads/1970/01/f8.jpg",
+      "source": "https://moerenumapark.jp/pyramid/",
+      "width": 1000,
+      "height": 444
+    },
+    {
+      "file": "assets/exploration/day5/pyramid-2.webp",
+      "originalUrl": "http://moerenumapark.jp/control-panel/wp-content/uploads/2014/05/img011_11.jpg",
+      "source": "https://moerenumapark.jp/pyramid/",
+      "width": 280,
+      "height": 180
+    },
+    {
+      "file": "assets/exploration/day5/pyramid-3.webp",
+      "originalUrl": "http://moerenumapark.jp/control-panel/wp-content/uploads/2014/05/img011_13.jpg",
+      "source": "https://moerenumapark.jp/pyramid/",
+      "width": 280,
+      "height": 180
+    }
+  ],
+  "play": [
+    {
+      "file": "assets/exploration/day5/play-1.webp",
+      "originalUrl": "https://moerenumapark.jp/control-panel/wp-content/uploads/1970/01/play-l.jpg",
+      "source": "https://moerenumapark.jp/play_mountain/",
+      "width": 1000,
+      "height": 444
+    },
+    {
+      "file": "assets/exploration/day5/play-2.webp",
+      "originalUrl": "http://moerenumapark.jp/control-panel/wp-content/uploads/1970/01/play-s.jpg",
+      "source": "https://moerenumapark.jp/play_mountain/",
+      "width": 560,
+      "height": 360
+    },
+    {
+      "file": "assets/exploration/day5/play-3.webp",
+      "originalUrl": "https://moerenumapark.jp/control-panel/wp-content/uploads/1970/01/tetra-l.jpg",
+      "source": "https://moerenumapark.jp/tetra_mound/",
+      "width": 1000,
+      "height": 444
+    }
+  ],
+  "maoi": [
+    {
+      "file": "assets/exploration/day5/maoi-1.webp",
+      "originalUrl": "https://maoinooka.jp/.assets/mv_10.jpg",
+      "source": "https://maoinooka.jp/",
+      "width": 1000,
+      "height": 565
+    },
+    {
+      "file": "assets/exploration/day5/maoi-2.webp",
+      "originalUrl": "https://maoinooka.jp/.assets/sec_30_20.jpg",
+      "source": "https://maoinooka.jp/",
+      "width": 502,
+      "height": 340
+    },
+    {
+      "file": "assets/exploration/day5/maoi-3.webp",
+      "originalUrl": "https://maoinooka.jp/.assets/sec_40_10.jpg",
+      "source": "https://maoinooka.jp/",
+      "width": 454,
+      "height": 290
+    }
+  ],
+  "shoufuu": [
+    {
+      "file": "assets/exploration/day5/shoufuu-1.webp",
+      "originalUrl": "https://shoufuuan.jp/wp/wp-content/uploads/2022/11/top_naganuma_img.jpg",
+      "source": "https://shoufuuan.jp/",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "assets/exploration/day5/shoufuu-2.webp",
+      "originalUrl": "https://shoufuuan.jp/wp/wp-content/uploads/2022/11/top_reason_img01-1.jpg",
+      "source": "https://shoufuuan.jp/",
+      "width": 800,
+      "height": 580
+    },
+    {
+      "file": "assets/exploration/day5/shoufuu-3.webp",
+      "originalUrl": "https://shoufuuan.jp/wp/wp-content/uploads/2022/11/top_reason_img02-1.jpg",
+      "source": "https://shoufuuan.jp/",
+      "width": 400,
+      "height": 400
+    }
+  ],
+  "onsen": [
+    {
+      "file": "assets/exploration/day5/onsen-1.webp",
+      "originalUrl": "https://www.naganuma-onsen.com/img/hotspring/nag02_2.jpg",
+      "source": "https://www.naganuma-onsen.com/hotspring/",
+      "width": 960,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day5/onsen-2.webp",
+      "originalUrl": "https://www.naganuma-onsen.com/img/hotspring/nag02_3.jpg",
+      "source": "https://www.naganuma-onsen.com/hotspring/",
+      "width": 960,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day5/onsen-3.webp",
+      "originalUrl": "https://www.naganuma-onsen.com/img/hotspring/nag02_4.jpg",
+      "source": "https://www.naganuma-onsen.com/hotspring/",
+      "width": 960,
+      "height": 400
+    }
+  ],
+  "nishino": [
+    {
+      "file": "assets/exploration/day5/nishino-1.webp",
+      "originalUrl": "https://tabiiro.jp/lpimg/leisure/210110/main/img1.jpg",
+      "source": "https://tabiiro.jp/leisure/s/210110-sapporo-nishinojinja/",
+      "width": 800,
+      "height": 549
+    },
+    {
+      "file": "assets/exploration/day5/nishino-2.webp",
+      "originalUrl": "https://tabiiro.brimgs.com/book/_leisure/210110/tl3/images/main/img4.jpg",
+      "source": "https://tabiiro.jp/leisure/s/210110-sapporo-nishinojinja/",
+      "width": 1000,
+      "height": 441
+    },
+    {
+      "file": "assets/exploration/day5/nishino-3.webp",
+      "originalUrl": "https://nishinojinja.or.jp/wpdev/wp-content/themes/nishino/images/top_ryoen.jpg",
+      "source": "https://nishinojinja.or.jp/",
+      "width": 300,
+      "height": 225
+    }
+  ],
+  "satoland": [
+    {
+      "file": "assets/exploration/day5/satoland-1.webp",
+      "originalUrl": "https://www.satoland.com/files/libs/2202/m/201906030837177181.jpg?1617868731",
+      "source": "https://www.satoland.com/publics/index/305/",
+      "width": 160,
+      "height": 107
+    },
+    {
+      "file": "assets/exploration/day5/satoland-2.webp",
+      "originalUrl": "https://www.satoland.com/files/libs/3070/m/202012251442449552.JPG?1618624671",
+      "source": "https://www.satoland.com/publics/index/305/",
+      "width": 160,
+      "height": 120
+    },
+    {
+      "file": "assets/exploration/day5/satoland-3.webp",
+      "originalUrl": "https://www.satoland.com/files/libs/3370/m/202104081651576205.JPG?1617868318",
+      "source": "https://www.satoland.com/publics/index/305/",
+      "width": 160,
+      "height": 120
+    }
+  ],
+  "icenoie": [
+    {
+      "file": "assets/exploration/day5/icenoie-1.webp",
+      "originalUrl": "https://www.1000sai-chitose.or.jp/lsc/upfile/spot/0000/1060/1060_2_l.jpg",
+      "source": "https://www.1000sai-chitose.or.jp/spot/detail_1060.html",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day5/icenoie-2.webp",
+      "originalUrl": "https://www.1000sai-chitose.or.jp/lsc/upfile/spot/0000/1060/1060_1_l.jpg",
+      "source": "https://www.1000sai-chitose.or.jp/spot/detail_1060.html",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day5/icenoie-3.webp",
+      "originalUrl": "https://www.1000sai-chitose.or.jp/lsc/upfile/spot/0000/1060/1060_3_l.jpg",
+      "source": "https://www.1000sai-chitose.or.jp/spot/detail_1060.html",
+      "width": 1000,
+      "height": 666
+    }
+  ],
+  "jingis": [
+    {
+      "file": "assets/exploration/day5/jingis-1.webp",
+      "originalUrl": "https://www.naganuma-onsen.com/img/cuisine/jingiskan-mv2.jpg",
+      "source": "https://www.naganuma-onsen.com/cuisine/",
+      "width": 960,
+      "height": 480
+    },
+    {
+      "file": "assets/exploration/day5/jingis-2.webp",
+      "originalUrl": "https://www.naganuma-onsen.com/img/jingiskan-maoi.jpg",
+      "source": "https://www.naganuma-onsen.com/cuisine/",
+      "width": 202,
+      "height": 151
+    },
+    {
+      "file": "assets/exploration/day5/jingis-3.webp",
+      "originalUrl": "https://www.naganuma-onsen.com/img/jingiskan-kanehiro.jpg",
+      "source": "https://www.naganuma-onsen.com/cuisine/",
+      "width": 300,
+      "height": 224
+    }
+  ]
+}
