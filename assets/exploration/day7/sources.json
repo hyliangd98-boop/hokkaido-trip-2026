@@ -1,0 +1,393 @@
+{
+  "takasago": [
+    {
+      "file": "assets/exploration/day7/takasago-1.webp",
+      "originalUrl": "https://takasagoshuzo.com/images/meiji-sakagura/top.jpg",
+      "source": "https://takasagoshuzo.com/meiji-sakagura/",
+      "width": 1000,
+      "height": 689
+    },
+    {
+      "file": "assets/exploration/day7/takasago-2.webp",
+      "originalUrl": "https://takasagoshuzo.com/images/meiji-sakagura/meiji01.jpg",
+      "source": "https://takasagoshuzo.com/meiji-sakagura/",
+      "width": 615,
+      "height": 408
+    },
+    {
+      "file": "assets/exploration/day7/takasago-3.webp",
+      "originalUrl": "https://takasagoshuzo.com/images/meiji-sakagura/meiji02.jpg",
+      "source": "https://takasagoshuzo.com/meiji-sakagura/",
+      "width": 615,
+      "height": 408
+    }
+  ],
+  "otokoyama": [
+    {
+      "file": "assets/exploration/day7/otokoyama-1.webp",
+      "originalUrl": "https://www.otokoyama.com/images/museum_headline.jpg",
+      "source": "https://www.otokoyama.com/museum/",
+      "width": 1000,
+      "height": 480
+    },
+    {
+      "file": "assets/exploration/day7/otokoyama-2.webp",
+      "originalUrl": "https://www.otokoyama.com/images/museum_section01.jpg",
+      "source": "https://www.otokoyama.com/museum/",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "file": "assets/exploration/day7/otokoyama-3.webp",
+      "originalUrl": "https://www.otokoyama.com/images/museum_section02.jpg",
+      "source": "https://www.otokoyama.com/museum/",
+      "width": 640,
+      "height": 360
+    }
+  ],
+  "adc": [
+    {
+      "file": "assets/exploration/day7/adc-1.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/3181/13181_1_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_13181.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day7/adc-2.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/3181/13181_2_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_13181.html",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day7/adc-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/3181/13181_3_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_13181.html",
+      "width": 1000,
+      "height": 666
+    }
+  ],
+  "seal": [
+    {
+      "file": "assets/exploration/day7/seal-1.webp",
+      "originalUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055081_d/img/001.jpg",
+      "source": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055081.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day7/seal-2.webp",
+      "originalUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055081_d/img/007.jpg",
+      "source": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055081.html",
+      "width": 567,
+      "height": 850
+    },
+    {
+      "file": "assets/exploration/day7/seal-3.webp",
+      "originalUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055081_d/img/006.jpg",
+      "source": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055081.html",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "polar": [
+    {
+      "file": "assets/exploration/day7/polar-1.webp",
+      "originalUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/p008551_d/img/001.jpg",
+      "source": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/p008551.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day7/polar-2.webp",
+      "originalUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/p008551_d/img/002.jpg",
+      "source": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/p008551.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day7/polar-3.webp",
+      "originalUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/p008551_d/img/003.jpg",
+      "source": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/p008551.html",
+      "width": 1000,
+      "height": 667
+    }
+  ],
+  "lunch": [
+    {
+      "file": "assets/exploration/day7/lunch-1.webp",
+      "originalUrl": "https://static.wixstatic.com/media/96a9d9_0220847db2ba436e9d0191b5f6376a10~mv2.jpg",
+      "source": "https://car82090.wixsite.com/kamuy-cikap/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day7/lunch-2.webp",
+      "originalUrl": "https://static.wixstatic.com/media/96a9d9_adb04a4378ca45cdbc5309f0e815a117~mv2.jpg",
+      "source": "https://car82090.wixsite.com/kamuy-cikap/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC",
+      "width": 1000,
+      "height": 728
+    },
+    {
+      "file": "assets/exploration/day7/lunch-3.webp",
+      "originalUrl": "https://static.wixstatic.com/media/96a9d9_cf098f8477ee40efbc466f95214920d0~mv2.png",
+      "source": "https://car82090.wixsite.com/kamuy-cikap/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC",
+      "width": 842,
+      "height": 595
+    }
+  ],
+  "sand": [
+    {
+      "file": "assets/exploration/day7/sand-1.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050166/1/data_nexco/1050166_1_main_visual.jpg",
+      "source": "https://www.driveplaza.com/sapa/1050/1050166/1/",
+      "width": 616,
+      "height": 220
+    },
+    {
+      "file": "assets/exploration/day7/sand-2.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050166/1/service/3/48ba9da728ce76b750d53037840a0367f73832ae.JPG",
+      "source": "https://www.driveplaza.com/sapa/1050/1050166/1/",
+      "width": 600,
+      "height": 424
+    },
+    {
+      "file": "assets/exploration/day7/sand-3.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050166/1/service/2/IMG_1248.JPG",
+      "source": "https://www.driveplaza.com/sapa/1050/1050166/1/",
+      "width": 600,
+      "height": 450
+    }
+  ],
+  "iwa": [
+    {
+      "file": "assets/exploration/day7/iwa-1.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050146/1/data_nexco/1050146_1_main_visual.jpg",
+      "source": "https://www.driveplaza.com/sapa/1050/1050146/1/",
+      "width": 616,
+      "height": 220
+    },
+    {
+      "file": "assets/exploration/day7/iwa-2.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050146/1/service/foodcourt/bcdba64416b549bf893651c6dbfd3f69eb88e230.jpg",
+      "source": "https://www.driveplaza.com/sapa/1050/1050146/1/",
+      "width": 600,
+      "height": 544
+    },
+    {
+      "file": "assets/exploration/day7/iwa-3.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050146/1/service/shopping/shopping_ranking02.jpg",
+      "source": "https://www.driveplaza.com/sapa/1050/1050146/1/",
+      "width": 600,
+      "height": 450
+    }
+  ],
+  "wattsu": [
+    {
+      "file": "assets/exploration/day7/wattsu-1.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050081/1/data_nexco/1050081_1_main_visual_3.jpg",
+      "source": "https://www.driveplaza.com/sapa/1050/1050081/1/",
+      "width": 616,
+      "height": 220
+    },
+    {
+      "file": "assets/exploration/day7/wattsu-2.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050081/1/service/2/IMG_4894.JPG",
+      "source": "https://www.driveplaza.com/sapa/1050/1050081/1/",
+      "width": 600,
+      "height": 476
+    },
+    {
+      "file": "assets/exploration/day7/wattsu-3.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050081/1/service/10/IMG_2347.JPG",
+      "source": "https://www.driveplaza.com/sapa/1050/1050081/1/",
+      "width": 600,
+      "height": 450
+    }
+  ],
+  "tarumae": [
+    {
+      "file": "assets/exploration/day7/tarumae-1.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050051/1/data_nexco/1050051_1_main_visual.jpg",
+      "source": "https://www.driveplaza.com/sapa/1050/1050051/1/",
+      "width": 616,
+      "height": 220
+    },
+    {
+      "file": "assets/exploration/day7/tarumae-2.webp",
+      "originalUrl": "https://hokkaido-nl.jp/cawm-content/uploads/2024/07/202407201537370_l.jpg",
+      "source": "https://hokkaido-nl.jp/article/34733",
+      "width": 1000,
+      "height": 662
+    },
+    {
+      "file": "assets/exploration/day7/tarumae-3.webp",
+      "originalUrl": "https://www.e-nexco.co.jp/pressroom/cms_assets/pressroom/2024/07/05/03.jpg",
+      "source": "https://www.e-nexco.co.jp/pressroom/hokkaido/2024/0705/00013915.html",
+      "width": 300,
+      "height": 225
+    }
+  ],
+  "onsenmarket": [
+    {
+      "file": "assets/exploration/day7/onsenmarket-1.webp",
+      "originalUrl": "https://ainu-upopoy.go.jp/gourmet/shop/img/noboribetu/noboribetu05-01.jpg",
+      "source": "https://ainu-upopoy.go.jp/gourmet/shop/noboribetu05.html",
+      "width": 1000,
+      "height": 677
+    },
+    {
+      "file": "assets/exploration/day7/onsenmarket-2.webp",
+      "originalUrl": "https://ainu-upopoy.go.jp/gourmet/shop/img/noboribetu/noboribetu05-02.jpg",
+      "source": "https://ainu-upopoy.go.jp/gourmet/shop/noboribetu05.html",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day7/onsenmarket-3.webp",
+      "originalUrl": "https://ainu-upopoy.go.jp/gourmet/shop/img/noboribetu/noboribetu05-03.jpg",
+      "source": "https://ainu-upopoy.go.jp/gourmet/shop/noboribetu05.html",
+      "width": 1000,
+      "height": 666
+    }
+  ],
+  "isekura": [
+    {
+      "file": "assets/exploration/day7/isekura-1.webp",
+      "originalUrl": "https://www.sanpei.club/page/isekura/images/image01.jpg",
+      "source": "https://www.sanpei.club/page/isekura/index.html",
+      "width": 380,
+      "height": 253
+    },
+    {
+      "file": "assets/exploration/day7/isekura-2.webp",
+      "originalUrl": "https://www.sanpei.club/page/isekura/images/image02.jpg",
+      "source": "https://www.sanpei.club/page/isekura/index.html",
+      "width": 460,
+      "height": 307
+    },
+    {
+      "file": "assets/exploration/day7/isekura-3.webp",
+      "originalUrl": "https://www.sanpei.club/page/isekura/images/image04.jpg",
+      "source": "https://www.sanpei.club/page/isekura/index.html",
+      "width": 460,
+      "height": 307
+    }
+  ],
+  "enma": [
+    {
+      "file": "assets/exploration/day7/enma-1.webp",
+      "originalUrl": "https://noboribetsu-spa.jp/wp/wp-content/uploads/2021/01/spot0103-1.jpg",
+      "source": "https://noboribetsu-spa.jp/spot/spot0103/",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day7/enma-2.webp",
+      "originalUrl": "https://noboribetsu-spa.jp/wp/wp-content/uploads/2021/01/spot0103-2.jpg",
+      "source": "https://noboribetsu-spa.jp/spot/spot0103/",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day7/enma-3.webp",
+      "originalUrl": "https://noboribetsu-spa.jp/wp/wp-content/uploads/2021/01/spot0103-3.jpg",
+      "source": "https://noboribetsu-spa.jp/spot/spot0103/",
+      "width": 1000,
+      "height": 563
+    }
+  ],
+  "sengen": [
+    {
+      "file": "assets/exploration/day7/sengen-1.webp",
+      "originalUrl": "https://noboribetsu-spa.jp/wp/wp-content/uploads/2021/01/spot0079-1.jpg",
+      "source": "https://noboribetsu-spa.jp/spot/spot0079/",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day7/sengen-2.webp",
+      "originalUrl": "https://noboribetsu-spa.jp/wp/wp-content/uploads/2021/01/spot0079-2.jpg",
+      "source": "https://noboribetsu-spa.jp/spot/spot0079/",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day7/sengen-3.webp",
+      "originalUrl": "https://noboribetsu-spa.jp/wp/wp-content/uploads/2021/01/spot0079-3.jpg",
+      "source": "https://noboribetsu-spa.jp/spot/spot0079/",
+      "width": 1000,
+      "height": 563
+    }
+  ],
+  "sagiri": [
+    {
+      "file": "assets/exploration/day7/sagiri-1.webp",
+      "originalUrl": "https://sagiriyu-noboribetsu.com/wp/wp-content/themes/sagiriyu/img/daiyokujoupage01.jpg",
+      "source": "https://sagiriyu-noboribetsu.com/daiyokujou/",
+      "width": 1000,
+      "height": 299
+    },
+    {
+      "file": "assets/exploration/day7/sagiri-2.webp",
+      "originalUrl": "https://sagiriyu-noboribetsu.com/wp/wp-content/themes/sagiriyu/img/s02.jpg",
+      "source": "https://sagiriyu-noboribetsu.com/daiyokujou/",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day7/sagiri-3.webp",
+      "originalUrl": "https://sagiriyu-noboribetsu.com/wp/wp-content/themes/sagiriyu/img/s01.jpg",
+      "source": "https://sagiriyu-noboribetsu.com/daiyokujou/",
+      "width": 1000,
+      "height": 666
+    }
+  ],
+  "penguin": [
+    {
+      "file": "assets/exploration/day7/penguin-1.webp",
+      "originalUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055082_d/img/001.jpg",
+      "source": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/facilityinformation/d055082.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day7/penguin-2.webp",
+      "originalUrl": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799_d/img/011_s.jpg",
+      "source": "https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/news2026.html",
+      "width": 300,
+      "height": 225
+    },
+    {
+      "file": "assets/exploration/day7/penguin-3.webp",
+      "originalUrl": "https://rimage.gnst.jp/livejapan.com/public/article/detail/a/10/00/a1000030/img/en/a1000030_parts_5b188e4a3b1c5.jpg?20200806184335=&q=80",
+      "source": "https://livejapan.com/en/in-hokkaido/in-pref-hokkaido/in-asahikawa/article-a1000030/",
+      "width": 750,
+      "height": 536
+    }
+  ],
+  "aeon": [
+    {
+      "file": "assets/exploration/day7/aeon-1.webp",
+      "originalUrl": "https://kr.aeonmall.global/_next/image?url=https%3A%2F%2F4ltg152e5bckmge3.public.blob.vercel-storage.com%2Fassets%2Fimages%2Faroundasahikawastation%2Findex%2Fimg-kv_1.jpg&w=3840&q=75",
+      "source": "https://kr.aeonmall.global/mall/aroundasahikawastation",
+      "width": 1000,
+      "height": 375
+    },
+    {
+      "file": "assets/exploration/day7/aeon-2.webp",
+      "originalUrl": "https://kr.aeonmall.global/_next/image?url=https%3A%2F%2F4ltg152e5bckmge3.public.blob.vercel-storage.com%2Fassets%2Fimages%2Faroundasahikawastation%2Fshops%2Fimg-shops_13.jpg&w=640&q=75",
+      "source": "https://kr.aeonmall.global/mall/aroundasahikawastation",
+      "width": 360,
+      "height": 240
+    },
+    {
+      "file": "assets/exploration/day7/aeon-3.webp",
+      "originalUrl": "https://kr.aeonmall.global/_next/image?url=https%3A%2F%2F4ltg152e5bckmge3.public.blob.vercel-storage.com%2Fassets%2Fimages%2Faroundasahikawastation%2Fshops%2Fimg-shops_33.jpg&w=640&q=75",
+      "source": "https://kr.aeonmall.global/mall/aroundasahikawastation",
+      "width": 360,
+      "height": 240
+    }
+  ]
+}
