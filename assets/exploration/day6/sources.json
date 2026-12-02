@@ -1,0 +1,439 @@
+{
+  "hill": [
+    {
+      "file": "assets/exploration/day6/hill-1.webp",
+      "originalUrl": "https://okanoue-coffee.com/images/concept.jpg",
+      "source": "https://okanoue-coffee.com/",
+      "width": 623,
+      "height": 850
+    },
+    {
+      "file": "assets/exploration/day6/hill-2.webp",
+      "originalUrl": "https://okanoue-coffee.com/images/concept2.jpg",
+      "source": "https://okanoue-coffee.com/",
+      "width": 440,
+      "height": 600
+    },
+    {
+      "file": "assets/exploration/day6/hill-3.webp",
+      "originalUrl": "https://okanoue-coffee.com/images/mainimage_bg2.jpg",
+      "source": "https://okanoue-coffee.com/",
+      "width": 1000,
+      "height": 663
+    }
+  ],
+  "koyamame": [
+    {
+      "file": "assets/exploration/day6/koyamame-1.webp",
+      "originalUrl": "https://www.koyamameroastery.com/asset/img/top/img_top_01_02_pc.jpg",
+      "source": "https://www.koyamameroastery.com/",
+      "width": 600,
+      "height": 800
+    },
+    {
+      "file": "assets/exploration/day6/koyamame-2.webp",
+      "originalUrl": "https://www.koyamameroastery.com/asset/img/top/img_top_02_pc.jpg",
+      "source": "https://www.koyamameroastery.com/",
+      "width": 600,
+      "height": 800
+    },
+    {
+      "file": "assets/exploration/day6/koyamame-3.webp",
+      "originalUrl": "https://www.koyamameroastery.com/asset/img/top/img_top_03_pc.jpg",
+      "source": "https://www.koyamameroastery.com/",
+      "width": 600,
+      "height": 800
+    }
+  ],
+  "iwaki": [
+    {
+      "file": "assets/exploration/day6/iwaki-1.webp",
+      "originalUrl": "https://naganuma-kanko.com/cms/wp-content/uploads/2023/12/489378dc9f613bf0d741bd39907bf3e4-1024x680.jpg",
+      "source": "https://naganuma-kanko.com/spot/1005/",
+      "width": 1000,
+      "height": 664
+    },
+    {
+      "file": "assets/exploration/day6/iwaki-2.webp",
+      "originalUrl": "https://naganuma-kanko.com/cms/wp-content/uploads/2023/12/iwaki002-768x513.jpg",
+      "source": "https://naganuma-kanko.com/spot/1005/",
+      "width": 768,
+      "height": 513
+    },
+    {
+      "file": "assets/exploration/day6/iwaki-3.webp",
+      "originalUrl": "https://naganuma-kanko.com/cms/wp-content/uploads/2023/12/3efaa3bf51f19677acb3a575cc86eba0-768x510.jpg",
+      "source": "https://naganuma-kanko.com/spot/1005/",
+      "width": 768,
+      "height": 510
+    }
+  ],
+  "shimukappu": [
+    {
+      "file": "assets/exploration/day6/shimukappu-1.webp",
+      "originalUrl": "https://hokkaido-michinoeki.jp/wp-content/uploads/2016/03/自然体感しむかっぷ大.jpg",
+      "source": "https://www.hokkaido-michinoeki.jp/michinoeki/2298/",
+      "width": 1000,
+      "height": 318
+    },
+    {
+      "file": "assets/exploration/day6/shimukappu-2.webp",
+      "originalUrl": "https://www.hokkaido-michinoeki.jp/wp-content/uploads/2016/03/%E8%87%AA%E7%84%B6%E4%BD%93%E6%84%9F%E3%81%97%E3%82%80%E3%81%8B%E3%81%A3%E3%81%B7%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A92.jpg",
+      "source": "https://www.hokkaido-michinoeki.jp/michinoeki/2298/",
+      "width": 330,
+      "height": 220
+    },
+    {
+      "file": "assets/exploration/day6/shimukappu-3.webp",
+      "originalUrl": "https://www.hokkaido-michinoeki.jp/wp-content/uploads/2016/03/phb_671.gif",
+      "source": "https://www.hokkaido-michinoeki.jp/michinoeki/2298/",
+      "width": 144,
+      "height": 105
+    }
+  ],
+  "cheese": [
+    {
+      "file": "assets/exploration/day6/cheese-1.webp",
+      "originalUrl": "https://www.furano-cheese.jp/file/10/cheese_atelier.jpg",
+      "source": "https://www.furano-cheese.jp/html/koubou.html",
+      "width": 230,
+      "height": 230
+    },
+    {
+      "file": "assets/exploration/day6/cheese-2.webp",
+      "originalUrl": "https://www.furano-cheese.jp/file/10/direct_sale_shop.jpg",
+      "source": "https://www.furano-cheese.jp/html/koubou.html",
+      "width": 230,
+      "height": 230
+    },
+    {
+      "file": "assets/exploration/day6/cheese-3.webp",
+      "originalUrl": "https://www.furano-cheese.jp/file/10/cheese-manufacturing.jpg",
+      "source": "https://www.furano-cheese.jp/html/koubou.html",
+      "width": 230,
+      "height": 230
+    }
+  ],
+  "mori": [
+    {
+      "file": "assets/exploration/day6/mori-1.webp",
+      "originalUrl": "https://www.princehotels.co.jp/image/2026_01_main_tokei2.jpg",
+      "source": "https://www.princehotels.co.jp/shinfurano/restaurant/morinotokei/",
+      "width": 1000,
+      "height": 319
+    },
+    {
+      "file": "assets/exploration/day6/mori-2.webp",
+      "originalUrl": "https://www.princehotels.co.jp/image/2023_2_lv1_tokei_15.jpg",
+      "source": "https://www.princehotels.co.jp/shinfurano/restaurant/morinotokei/",
+      "width": 890,
+      "height": 501
+    },
+    {
+      "file": "assets/exploration/day6/mori-3.webp",
+      "originalUrl": "https://www.princehotels.co.jp/image/2026_1_lv1_tokei_1.jpg",
+      "source": "https://www.princehotels.co.jp/shinfurano/restaurant/morinotokei/",
+      "width": 890,
+      "height": 501
+    }
+  ],
+  "craft": [
+    {
+      "file": "assets/exploration/day6/craft-1.webp",
+      "originalUrl": "https://www.princehotels.co.jp/image.jsp?id=312084",
+      "source": "https://www.princehotels.co.jp/shinfurano/facility/ningle_terrace/",
+      "width": 890,
+      "height": 501
+    },
+    {
+      "file": "assets/exploration/day6/craft-2.webp",
+      "originalUrl": "https://www.princehotels.co.jp/image.jsp?id=312443",
+      "source": "https://www.princehotels.co.jp/shinfurano/facility/ningle_terrace/",
+      "width": 890,
+      "height": 501
+    },
+    {
+      "file": "assets/exploration/day6/craft-3.webp",
+      "originalUrl": "https://www.princehotels.co.jp/image.jsp?id=312456",
+      "source": "https://www.princehotels.co.jp/shinfurano/facility/ningle_terrace/",
+      "width": 890,
+      "height": 501
+    }
+  ],
+  "shinya": [
+    {
+      "file": "assets/exploration/day6/shinya-1.webp",
+      "originalUrl": "https://www.furanotourism.com/spro_cms/upimg/l/20130404153024312_50283.jpg",
+      "source": "https://www.furanotourism.com/jp/spot/spot_D.php?id=123",
+      "width": 800,
+      "height": 555
+    },
+    {
+      "file": "assets/exploration/day6/shinya-2.webp",
+      "originalUrl": "https://www.furanotourism.com/spro_cms/upimg/l/20130404153024312_11013.jpg",
+      "source": "https://www.furanotourism.com/jp/spot/spot_D.php?id=123",
+      "width": 800,
+      "height": 555
+    },
+    {
+      "file": "assets/exploration/day6/shinya-3.webp",
+      "originalUrl": "https://www.furanotourism.com/spro_cms/upimg/l/20130404153024312_33393.jpg",
+      "source": "https://www.furanotourism.com/jp/spot/spot_D.php?id=123",
+      "width": 800,
+      "height": 555
+    }
+  ],
+  "bieistation": [
+    {
+      "file": "assets/exploration/day6/bieistation-1.webp",
+      "originalUrl": "https://www.town.biei.hokkaido.jp/files/00005100/00005192/ekimae.jpg",
+      "source": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "file": "assets/exploration/day6/bieistation-2.webp",
+      "originalUrl": "https://www.town.biei.hokkaido.jp/files/00005100/00005192/yakuba_r.jpg",
+      "source": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "file": "assets/exploration/day6/bieistation-3.webp",
+      "originalUrl": "https://www.town.biei.hokkaido.jp/files/00005100/00005192/toshokan_l_r.jpg",
+      "source": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+      "width": 400,
+      "height": 261
+    }
+  ],
+  "biruke": [
+    {
+      "file": "assets/exploration/day6/biruke-1.webp",
+      "originalUrl": "https://www.biei-hokkaido.jp/wp3/wp-content/uploads/2023/10/shopsub03.jpg",
+      "source": "https://www.biei-hokkaido.jp/ja/facility/shirogane-biruke",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day6/biruke-2.webp",
+      "originalUrl": "https://www.biei-hokkaido.jp/wp3/wp-content/uploads/2023/10/shopsub02.jpg",
+      "source": "https://www.biei-hokkaido.jp/ja/facility/shirogane-biruke",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day6/biruke-3.webp",
+      "originalUrl": "https://www.biei-hokkaido.jp/wp3/wp-content/uploads/2023/10/shopsub01.jpg",
+      "source": "https://www.biei-hokkaido.jp/ja/facility/shirogane-biruke",
+      "width": 1000,
+      "height": 563
+    }
+  ],
+  "baikohken": [
+    {
+      "file": "assets/exploration/day6/baikohken-1.webp",
+      "originalUrl": "https://taisetsu-kamui.jp/cms/wp-content/uploads/2026/03/IMG_1220.jpg",
+      "source": "https://taisetsu-kamui.jp/gourmet/11636",
+      "width": 637,
+      "height": 850
+    },
+    {
+      "file": "assets/exploration/day6/baikohken-2.webp",
+      "originalUrl": "https://taisetsu-kamui.jp/cms/wp-content/uploads/2026/03/IMG_0746-1.jpg",
+      "source": "https://taisetsu-kamui.jp/gourmet/11636",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day6/baikohken-3.webp",
+      "originalUrl": "https://taisetsu-kamui.jp/cms/wp-content/uploads/2025/10/梅光軒外観.jpg",
+      "source": "https://taisetsu-kamui.jp/gourmet/11636",
+      "width": 680,
+      "height": 850
+    }
+  ],
+  "ginneko": [
+    {
+      "file": "assets/exploration/day6/ginneko-1.webp",
+      "originalUrl": "https://p1-43e790c9.imageflux.jp/c!/w=1200,h=900,ir=auto,a=0,u=0,f=webp,q=75/media/005/202602/20260207_130321.jpg?v=20260227112402",
+      "source": "https://moula.jp/articles/trip_eat/entry-8600.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day6/ginneko-2.webp",
+      "originalUrl": "https://p1-43e790c9.imageflux.jp/c!/w=840,h=630,ir=auto,a=0,u=0,f=webp,q=75/media/005/202602/20251220_173751.jpg?v=20260226102254",
+      "source": "https://moula.jp/articles/trip_eat/entry-8600.html",
+      "width": 840,
+      "height": 630
+    },
+    {
+      "file": "assets/exploration/day6/ginneko-3.webp",
+      "originalUrl": "https://p1-43e790c9.imageflux.jp/c!/w=840,h=630,ir=auto,a=0,u=0,f=webp,q=75/media/005/202602/20251220_181611.jpg?v=20260226102851",
+      "source": "https://moula.jp/articles/trip_eat/entry-8600.html",
+      "width": 840,
+      "height": 630
+    }
+  ],
+  "daikokuya": [
+    {
+      "file": "assets/exploration/day6/daikokuya-1.webp",
+      "originalUrl": "https://taisetsu-kamui.jp/cms/wp-content/uploads/2025/10/01_大黒屋.jpg",
+      "source": "https://taisetsu-kamui.jp/gourmet/13468",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day6/daikokuya-2.webp",
+      "originalUrl": "https://taisetsu-kamui.jp/cms/wp-content/uploads/2025/10/大黒屋2.jpg",
+      "source": "https://taisetsu-kamui.jp/gourmet/13468",
+      "width": 680,
+      "height": 850
+    },
+    {
+      "file": "assets/exploration/day6/daikokuya-3.webp",
+      "originalUrl": "https://taisetsu-kamui.jp/cms/wp-content/uploads/2025/10/大黒屋3.jpg",
+      "source": "https://taisetsu-kamui.jp/gourmet/13468",
+      "width": 680,
+      "height": 850
+    }
+  ],
+  "illumination": [
+    {
+      "file": "assets/exploration/day6/illumination-1.webp",
+      "originalUrl": "https://cdn.peraichi.com/userData/5a018f42-6e14-4596-91d9-2b4c0a0000fe/img/fb78f3be-9ece-4087-bddc-fe702aaf5d5c/DSC_0324___.jpeg",
+      "source": "https://machiakari.atca.jp/",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day6/illumination-2.webp",
+      "originalUrl": "https://cdn.peraichi.com/userData/5a018f42-6e14-4596-91d9-2b4c0a0000fe/img/8f2475bd-7119-4f10-b5d7-d1caa91ed825/DSC_0362___.jpeg",
+      "source": "https://machiakari.atca.jp/",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day6/illumination-3.webp",
+      "originalUrl": "https://cdn.peraichi.com/userData/5a018f42-6e14-4596-91d9-2b4c0a0000fe/img/b428eba3-6b55-40a8-8710-28fb992f23f8/DSC_0918___.jpeg",
+      "source": "https://machiakari.atca.jp/",
+      "width": 1000,
+      "height": 666
+    }
+  ],
+  "aeon": [
+    {
+      "file": "assets/exploration/day6/aeon-1.webp",
+      "originalUrl": "https://kr.aeonmall.global/_next/image?url=https%3A%2F%2F4ltg152e5bckmge3.public.blob.vercel-storage.com%2Fassets%2Fimages%2Faroundasahikawastation%2Findex%2Fimg-kv_1.jpg&w=3840&q=75",
+      "source": "https://kr.aeonmall.global/mall/aroundasahikawastation",
+      "width": 1000,
+      "height": 375
+    },
+    {
+      "file": "assets/exploration/day6/aeon-2.webp",
+      "originalUrl": "https://kr.aeonmall.global/_next/image?url=https%3A%2F%2F4ltg152e5bckmge3.public.blob.vercel-storage.com%2Fassets%2Fimages%2Faroundasahikawastation%2Fshops%2Fimg-shops_13.jpg&w=640&q=75",
+      "source": "https://kr.aeonmall.global/mall/aroundasahikawastation",
+      "width": 360,
+      "height": 240
+    },
+    {
+      "file": "assets/exploration/day6/aeon-3.webp",
+      "originalUrl": "https://kr.aeonmall.global/_next/image?url=https%3A%2F%2F4ltg152e5bckmge3.public.blob.vercel-storage.com%2Fassets%2Fimages%2Faroundasahikawastation%2Fshops%2Fimg-shops_33.jpg&w=640&q=75",
+      "source": "https://kr.aeonmall.global/mall/aroundasahikawastation",
+      "width": 360,
+      "height": 240
+    }
+  ],
+  "maoi": [
+    {
+      "file": "assets/exploration/day6/maoi-1.webp",
+      "originalUrl": "https://maoinooka.jp/.assets/mv_10.jpg",
+      "source": "https://maoinooka.jp/",
+      "width": 1000,
+      "height": 565
+    },
+    {
+      "file": "assets/exploration/day6/maoi-2.webp",
+      "originalUrl": "https://maoinooka.jp/.assets/sec_30_20.jpg",
+      "source": "https://maoinooka.jp/",
+      "width": 502,
+      "height": 340
+    },
+    {
+      "file": "assets/exploration/day6/maoi-3.webp",
+      "originalUrl": "https://maoinooka.jp/.assets/sec_40_10.jpg",
+      "source": "https://maoinooka.jp/",
+      "width": 454,
+      "height": 290
+    }
+  ],
+  "shoufuu": [
+    {
+      "file": "assets/exploration/day6/shoufuu-1.webp",
+      "originalUrl": "https://shoufuuan.jp/wp/wp-content/uploads/2022/11/top_naganuma_img.jpg",
+      "source": "https://shoufuuan.jp/",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "assets/exploration/day6/shoufuu-2.webp",
+      "originalUrl": "https://shoufuuan.jp/wp/wp-content/uploads/2022/11/top_reason_img01-1.jpg",
+      "source": "https://shoufuuan.jp/",
+      "width": 800,
+      "height": 580
+    },
+    {
+      "file": "assets/exploration/day6/shoufuu-3.webp",
+      "originalUrl": "https://shoufuuan.jp/wp/wp-content/uploads/2022/11/top_reason_img02-1.jpg",
+      "source": "https://shoufuuan.jp/",
+      "width": 400,
+      "height": 400
+    }
+  ],
+  "blue": [
+    {
+      "file": "assets/exploration/day6/blue-1.webp",
+      "originalUrl": "https://www.town.biei.hokkaido.jp/files/00005100/00005192/huyu_aoiike.jpg",
+      "source": "https://www.town.biei.hokkaido.jp/culture/event/illuminate.html",
+      "width": 753,
+      "height": 500
+    },
+    {
+      "file": "assets/exploration/day6/blue-2.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0511/10511_1_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10511.html",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "file": "assets/exploration/day6/blue-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0511/10511_2_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10511.html",
+      "width": 1000,
+      "height": 750
+    }
+  ],
+  "marche": [
+    {
+      "file": "assets/exploration/day6/marche-1.webp",
+      "originalUrl": "https://marche.furano.jp/wordpress/wp-content/uploads/cache/2020/03/marche1_argent1/811774271.jpg",
+      "source": "https://marche.furano.jp/?page_id=1610",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "file": "assets/exploration/day6/marche-2.webp",
+      "originalUrl": "https://marche.furano.jp/wordpress/wp-content/uploads/2026/11/やさいだし1-300x200.jpg",
+      "source": "https://marche.furano.jp/",
+      "width": 300,
+      "height": 200
+    },
+    {
+      "file": "assets/exploration/day6/marche-3.webp",
+      "originalUrl": "https://marche.furano.jp/wordpress/wp-content/uploads/2026/11/チョコクレープ4-300x200.jpg",
+      "source": "https://marche.furano.jp/",
+      "width": 300,
+      "height": 200
+    }
+  ]
+}
