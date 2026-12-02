@@ -1,0 +1,554 @@
+{
+  "triangle": [
+    {
+      "file": "assets/exploration/day4/triangle-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2018/05/0f1ab24cca6b5649bdcc919bf505d47e.jpg",
+      "source": "https://otaru.gr.jp/shop/otarusankakuichiba",
+      "width": 399,
+      "height": 299
+    },
+    {
+      "file": "assets/exploration/day4/triangle-2.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2018/05/5483c9ce6985fff034fb16c270b4ba1c.jpg",
+      "source": "https://otaru.gr.jp/shop/otarusankakuichiba",
+      "width": 434,
+      "height": 330
+    },
+    {
+      "file": "assets/exploration/day4/triangle-3.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2018/05/5c0f7bb07f785183be00fcac5b62acbb.jpg",
+      "source": "https://otaru.gr.jp/shop/otarusankakuichiba",
+      "width": 434,
+      "height": 330
+    }
+  ],
+  "canalmuseum": [
+    {
+      "file": "assets/exploration/day4/canalmuseum-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/4280b1d477c6e0e4b1886451554d887f-1144x800.jpg",
+      "source": "https://otaru.gr.jp/shop/otaru-museum-canal",
+      "width": 1000,
+      "height": 699
+    },
+    {
+      "file": "assets/exploration/day4/canalmuseum-2.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/47bcedebfbd63a2d4013949cf286cb50-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/otaru-museum-canal",
+      "width": 490,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day4/canalmuseum-3.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/33c1b2c62f36711a2d41de07a6f343de-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/otaru-museum-canal",
+      "width": 490,
+      "height": 400
+    }
+  ],
+  "hall": [
+    {
+      "file": "assets/exploration/day4/hall-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/62b22644ee28cf01d4f5e837012049e7-1024x683.jpg",
+      "source": "https://otaru.gr.jp/shop/kitaichiglass-building3-hall",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "file": "assets/exploration/day4/hall-2.webp",
+      "originalUrl": "https://assets.st-note.com/production/uploads/images/138112405/picture_pc_32e0c81b2ccb48c992a1797a8f8b90b2.jpg",
+      "source": "https://note.com/hirawaka/n/na1e602df617a",
+      "width": 567,
+      "height": 850
+    },
+    {
+      "file": "assets/exploration/day4/hall-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/article/0000/0052/52_1_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/blog/detail_52.html",
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "venice": [
+    {
+      "file": "assets/exploration/day4/venice-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/196c04d3160819131624c8cf4e669b3b-17-1144x800.jpg",
+      "source": "https://otaru.gr.jp/shop/kitaichi_venetian",
+      "width": 1000,
+      "height": 699
+    },
+    {
+      "file": "assets/exploration/day4/venice-2.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/6e2a51d5542d9c09b42d902b3d80a950-13-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/kitaichi_venetian",
+      "width": 490,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day4/venice-3.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/a7cb8cf72836d255f274734b1e9dec20-1-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/kitaichi_venetian",
+      "width": 490,
+      "height": 400
+    }
+  ],
+  "music": [
+    {
+      "file": "assets/exploration/day4/music-1.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0110/10110_10_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10110.html",
+      "width": 1000,
+      "height": 665
+    },
+    {
+      "file": "assets/exploration/day4/music-2.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0110/10110_1_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10110.html",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day4/music-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0110/10110_3_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10110.html",
+      "width": 1000,
+      "height": 563
+    }
+  ],
+  "rokkatei": [
+    {
+      "file": "assets/exploration/day4/rokkatei-1.webp",
+      "originalUrl": "https://www.rokkatei.co.jp/wp-content/uploads/2019/09/sapporo_01_09.jpg",
+      "source": "https://www.rokkatei.co.jp/shop/sapporo/",
+      "width": 850,
+      "height": 600
+    },
+    {
+      "file": "assets/exploration/day4/rokkatei-2.webp",
+      "originalUrl": "https://tblg.k-img.com/restaurant/images/Rvw/185874/640x640_rect_bbed475997d5a8444f01b29153b65412.jpg",
+      "source": "https://tabelog.com/hokkaido/A0106/A010601/1006989/",
+      "width": 480,
+      "height": 640
+    },
+    {
+      "file": "assets/exploration/day4/rokkatei-3.webp",
+      "originalUrl": "https://tblg.k-img.com/restaurant/images/Rvw/271223/640x640_rect_662816d7bbe22d0bd3c8d94ce5bcd3d1.jpg",
+      "source": "https://tabelog.com/hokkaido/A0106/A010601/1006989/",
+      "width": 598,
+      "height": 640
+    }
+  ],
+  "kamaei": [
+    {
+      "file": "assets/exploration/day4/kamaei-1.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/75c140d3601436d9bf49d9f8aa3af58a-19-1144x800.jpg",
+      "source": "https://otaru.gr.jp/shop/kamaei-chokubaiten",
+      "width": 1000,
+      "height": 699
+    },
+    {
+      "file": "assets/exploration/day4/kamaei-2.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/c0ab4f4871d19ef95f11a8753a79bb0c-13-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/kamaei-chokubaiten",
+      "width": 490,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day4/kamaei-3.webp",
+      "originalUrl": "https://otaru.gr.jp/wp-content/uploads/2017/03/e9e3ba8ec09ed1311ee652f5c1980116-12-490x400.jpg",
+      "source": "https://otaru.gr.jp/shop/kamaei-chokubaiten",
+      "width": 490,
+      "height": 400
+    }
+  ],
+  "market": [
+    {
+      "file": "assets/exploration/day4/market-1.webp",
+      "originalUrl": "https://www.shin-nantaru.com/common/img/top/slide_kawashima.webp",
+      "source": "https://www.shin-nantaru.com/",
+      "width": 1000,
+      "height": 492
+    },
+    {
+      "file": "assets/exploration/day4/market-2.webp",
+      "originalUrl": "https://www.shin-nantaru.com/common/img/top/slide_sugimoto.webp",
+      "source": "https://www.shin-nantaru.com/",
+      "width": 1000,
+      "height": 492
+    },
+    {
+      "file": "assets/exploration/day4/market-3.webp",
+      "originalUrl": "https://www.shin-nantaru.com/common/img/top/about320x200.jpg",
+      "source": "https://www.shin-nantaru.com/",
+      "width": 320,
+      "height": 200
+    }
+  ],
+  "bank": [
+    {
+      "file": "assets/exploration/day4/bank-1.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0105/10105_1_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10105.html",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day4/bank-2.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0105/10105_2_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10105.html",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day4/bank-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0105/10105_3_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10105.html",
+      "width": 1000,
+      "height": 666
+    }
+  ],
+  "kinotoya": [
+    {
+      "file": "assets/exploration/day4/kinotoya-1.webp",
+      "originalUrl": "https://company.kinotoya.com/wp-content/uploads/2026/10/farm-1.jpg",
+      "source": "https://company.kinotoya.com/shop_list/farm/",
+      "width": 1000,
+      "height": 739
+    },
+    {
+      "file": "assets/exploration/day4/kinotoya-2.webp",
+      "originalUrl": "https://company.kinotoya.com/wp-content/themes/kinotoya-corporate/assets/img/shop/detail/2026_11_farm_tkg.jpg",
+      "source": "https://company.kinotoya.com/shop_list/farm/",
+      "width": 850,
+      "height": 850
+    },
+    {
+      "file": "assets/exploration/day4/kinotoya-3.webp",
+      "originalUrl": "https://company.kinotoya.com/wp-content/themes/kinotoya-corporate/assets/img/shop/detail/2019_09_d3f0c5d6c34641fdcd9ea41628e88531.jpg",
+      "source": "https://company.kinotoya.com/shop_list/farm/",
+      "width": 600,
+      "height": 600
+    }
+  ],
+  "cocco": [
+    {
+      "file": "assets/exploration/day4/cocco-1.webp",
+      "originalUrl": "https://nagamitsufarm.com/wp-content/uploads/DSC_8589.jpg",
+      "source": "https://nagamitsufarm.com/cocco/",
+      "width": 800,
+      "height": 533
+    },
+    {
+      "file": "assets/exploration/day4/cocco-2.webp",
+      "originalUrl": "https://nagamitsufarm.com/wp-content/uploads/20220403_0868.jpg",
+      "source": "https://nagamitsufarm.com/cocco/",
+      "width": 600,
+      "height": 400
+    },
+    {
+      "file": "assets/exploration/day4/cocco-3.webp",
+      "originalUrl": "https://nagamitsufarm.com/wp-content/uploads/20220403_0889.jpg",
+      "source": "https://nagamitsufarm.com/cocco/",
+      "width": 600,
+      "height": 400
+    }
+  ],
+  "factory": [
+    {
+      "file": "assets/exploration/day4/factory-1.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/1103/11103_1_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/event/detail_11103.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day4/factory-2.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/1103/11103_2_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/event/detail_11103.html",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "file": "assets/exploration/day4/factory-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/1103/11103_3_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/event/detail_11103.html",
+      "width": 568,
+      "height": 850
+    }
+  ],
+  "aoao": [
+    {
+      "file": "assets/exploration/day4/aoao-1.webp",
+      "originalUrl": "https://www.sapporo.travel/cms/wp-content/uploads/2024/05/ホップするペンギン_昼の様子_re2-1-1200x998.jpg",
+      "source": "https://www.sapporo.travel/spot/facility/aoao/",
+      "width": 1000,
+      "height": 832
+    },
+    {
+      "file": "assets/exploration/day4/aoao-2.webp",
+      "originalUrl": "https://www.sapporo.travel/cms/wp-content/uploads/2024/05/クラゲ5_ナカサ-1-1200x800.jpg",
+      "source": "https://www.sapporo.travel/spot/facility/aoao/",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "file": "assets/exploration/day4/aoao-3.webp",
+      "originalUrl": "https://www.sapporo.travel/cms/wp-content/uploads/2024/05/ブルールーム5_ナカサ-1200x675.jpg",
+      "source": "https://www.sapporo.travel/spot/facility/aoao/",
+      "width": 1000,
+      "height": 563
+    }
+  ],
+  "kitakaro": [
+    {
+      "file": "assets/exploration/day4/kitakaro-1.webp",
+      "originalUrl": "https://www.kitakaro.com/client_info/KITAKARO/view/userweb/ext/tenpo/img/sapporo/201802/img02.jpg?timestamp=1795595803299",
+      "source": "https://www.kitakaro.com/ext/tenpo/sapporohonkan.html",
+      "width": 260,
+      "height": 200
+    },
+    {
+      "file": "assets/exploration/day4/kitakaro-2.webp",
+      "originalUrl": "https://www.kitakaro.com/client_info/KITAKARO/view/userweb/ext/tenpo/img/sapporo/201802/img03.jpg?timestamp=1795595803299",
+      "source": "https://www.kitakaro.com/ext/tenpo/sapporohonkan.html",
+      "width": 150,
+      "height": 200
+    },
+    {
+      "file": "assets/exploration/day4/kitakaro-3.webp",
+      "originalUrl": "https://www.kitakaro.com/client_info/KITAKARO/view/userweb/ext/tenpo/img/sapporo/201802/sweets03_img.jpg?timestamp=1795595803299",
+      "source": "https://www.kitakaro.com/ext/tenpo/sapporohonkan.html",
+      "width": 310,
+      "height": 207
+    }
+  ],
+  "lights": [
+    {
+      "file": "assets/exploration/day4/lights-1.webp",
+      "originalUrl": "https://www.sapporo.travel/white-illumination/assets/images/event/illumination/odori/img_003-01.webp",
+      "source": "https://www.sapporo.travel/white-illumination/event/illumination/odori/",
+      "width": 1000,
+      "height": 708
+    },
+    {
+      "file": "assets/exploration/day4/lights-2.webp",
+      "originalUrl": "https://www.sapporo.travel/white-illumination/assets/images/event/illumination/odori/img_004-01.webp",
+      "source": "https://www.sapporo.travel/white-illumination/event/illumination/odori/",
+      "width": 1000,
+      "height": 708
+    },
+    {
+      "file": "assets/exploration/day4/lights-3.webp",
+      "originalUrl": "https://www.sapporo.travel/white-illumination/assets/images/event/illumination/odori/img_005-01.webp",
+      "source": "https://www.sapporo.travel/white-illumination/event/illumination/odori/",
+      "width": 1000,
+      "height": 708
+    }
+  ],
+  "comichi": [
+    {
+      "file": "assets/exploration/day4/comichi-1.webp",
+      "originalUrl": "https://tanuki-comichi.com/wp-content/themes/comichi/images/shop_08.jpg",
+      "source": "https://tanuki-comichi.com/?v=8",
+      "width": 560,
+      "height": 424
+    },
+    {
+      "file": "assets/exploration/day4/comichi-2.webp",
+      "originalUrl": "https://tanuki-comichi.com/wp-content/themes/comichi/images/shop_05_fable.jpg",
+      "source": "https://tanuki-comichi.com/?v=8",
+      "width": 864,
+      "height": 654
+    },
+    {
+      "file": "assets/exploration/day4/comichi-3.webp",
+      "originalUrl": "https://tanuki-comichi.com/wp-content/themes/comichi/images/shop_16.jpg",
+      "source": "https://tanuki-comichi.com/?v=8",
+      "width": 560,
+      "height": 424
+    }
+  ],
+  "initial": [
+    {
+      "file": "assets/exploration/day4/initial-1.webp",
+      "originalUrl": "https://www.resol-hotel.jp/uploads/discovery/2025/p5_250228195853.png",
+      "source": "https://www.resol-hotel.jp/discovery/initial.sapporo",
+      "width": 750,
+      "height": 500
+    },
+    {
+      "file": "assets/exploration/day4/initial-2.webp",
+      "originalUrl": "https://www.resol-hotel.jp/uploads/discovery/2025/p5_250228200125.png",
+      "source": "https://www.resol-hotel.jp/discovery/initial.sapporo",
+      "width": 750,
+      "height": 500
+    },
+    {
+      "file": "assets/exploration/day4/initial-3.webp",
+      "originalUrl": "https://www.resol-hotel.jp/uploads/discovery/2025/p5_250228200441.png",
+      "source": "https://www.resol-hotel.jp/discovery/initial.sapporo",
+      "width": 750,
+      "height": 500
+    }
+  ],
+  "sato": [
+    {
+      "file": "assets/exploration/day4/sato-1.webp",
+      "originalUrl": "https://s-coupon.mma.jp/img/shop_images/4378/shop_image.jpg",
+      "source": "https://www.sapporo.travel/gourmet/shop/shop_649/",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "assets/exploration/day4/sato-2.webp",
+      "originalUrl": "https://s-coupon.mma.jp/img/shop_images/4379/shop_image.jpg",
+      "source": "https://www.sapporo.travel/gourmet/shop/shop_649/",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "file": "assets/exploration/day4/sato-3.webp",
+      "originalUrl": "https://s-coupon.mma.jp/img/shop_images/4380/shop_image.jpg",
+      "source": "https://www.sapporo.travel/gourmet/shop/shop_649/",
+      "width": 640,
+      "height": 480
+    }
+  ],
+  "penguin": [
+    {
+      "file": "assets/exploration/day4/penguin-1.webp",
+      "originalUrl": "https://www.sapporo.travel/cms/wp-content/uploads/2020/10/1600x800-penguin-do-8-1200x600-1.jpg",
+      "source": "https://www.sapporo.travel/gourmet/shop/ice-cream-penguin-dou/",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "file": "assets/exploration/day4/penguin-2.webp",
+      "originalUrl": "https://www.sapporo.travel/cms/wp-content/uploads/2020/10/1600x800-penguin-do-1-1200x600-1.jpg",
+      "source": "https://www.sapporo.travel/gourmet/shop/ice-cream-penguin-dou/",
+      "width": 1000,
+      "height": 500
+    },
+    {
+      "file": "assets/exploration/day4/penguin-3.webp",
+      "originalUrl": "https://www.sapporo.travel/cms/wp-content/uploads/2020/10/1600x800-penguin-do-3-1200x600-1.jpg",
+      "source": "https://www.sapporo.travel/gourmet/shop/ice-cream-penguin-dou/",
+      "width": 1000,
+      "height": 500
+    }
+  ],
+  "breakfast": [
+    {
+      "file": "assets/exploration/day4/breakfast-1.webp",
+      "originalUrl": "https://res.cloudinary.com/hrmedia/image/authenticated/s--Im0SPn-e--/20240929OMO5otaru-6189web_ai6l5u.webp",
+      "source": "https://hoshinoresorts.com/ja/hotels/omo5otaru/dining/9953/",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "file": "assets/exploration/day4/breakfast-2.webp",
+      "originalUrl": "https://res.cloudinary.com/hrmedia/image/authenticated/s--sVxZcnzN--/20240929OMO5otaru-6669web_jvdhrp.webp",
+      "source": "https://hoshinoresorts.com/ja/hotels/omo5otaru/dining/9953/",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "file": "assets/exploration/day4/breakfast-3.webp",
+      "originalUrl": "https://crea.ismcdn.jp/mwimgs/7/8/670wm/img_78e252631faeeee07437db8257c873e8528698.jpg",
+      "source": "https://crea.bunshun.jp/articles/-/38799?page=3",
+      "width": 670,
+      "height": 446
+    }
+  ],
+  "nagayama": [
+    {
+      "file": "assets/exploration/day4/nagayama-1.webp",
+      "originalUrl": "https://sapporoshi-nagayamatei.jp/wordpress/wp-content/uploads/2023/10/01_nagayamatei2023-1194x796.jpg",
+      "source": "https://sapporoshi-nagayamatei.jp/detail/",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "file": "assets/exploration/day4/nagayama-2.webp",
+      "originalUrl": "https://sapporoshi-nagayamatei.jp/wordpress/wp-content/uploads/2023/10/03_lounge-1194x796.jpg",
+      "source": "https://sapporoshi-nagayamatei.jp/detail/",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "file": "assets/exploration/day4/nagayama-3.webp",
+      "originalUrl": "https://sapporoshi-nagayamatei.jp/wordpress/wp-content/uploads/2023/10/04_nagayamarest01-1194x796.jpg",
+      "source": "https://sapporoshi-nagayamatei.jp/detail/",
+      "width": 1000,
+      "height": 667
+    }
+  ],
+  "christmas": [
+    {
+      "file": "assets/exploration/day4/christmas-1.webp",
+      "originalUrl": "https://www.sapporo.travel/white-illumination/assets/images/event/munich/main.webp",
+      "source": "https://www.sapporo.travel/white-illumination/event/munich/",
+      "width": 1000,
+      "height": 619
+    },
+    {
+      "file": "assets/exploration/day4/christmas-2.webp",
+      "originalUrl": "https://www.sapporo.travel/white-illumination/assets/images/event/munich/img_001.webp",
+      "source": "https://www.sapporo.travel/white-illumination/event/munich/",
+      "width": 1000,
+      "height": 708
+    },
+    {
+      "file": "assets/exploration/day4/christmas-3.webp",
+      "originalUrl": "https://www.sapporo.travel/white-illumination/assets/images/event/munich/img_002.webp",
+      "source": "https://www.sapporo.travel/white-illumination/event/munich/",
+      "width": 1000,
+      "height": 708
+    }
+  ],
+  "suage": [
+    {
+      "file": "assets/exploration/day4/suage-1.webp",
+      "originalUrl": "http://suage.info/wp/wp-content/uploads/2022/04/store1_bg.jpg@2x.jpg",
+      "source": "https://suage.info/stores/suage-plus/",
+      "width": 1000,
+      "height": 425
+    },
+    {
+      "file": "assets/exploration/day4/suage-2.webp",
+      "originalUrl": "https://suage.info/wp/wp-content/uploads/2025/11/Photoroom_20260703_142447.png",
+      "source": "https://suage.info/stores/suage-plus/",
+      "width": 771,
+      "height": 850
+    },
+    {
+      "file": "assets/exploration/day4/suage-3.webp",
+      "originalUrl": "https://suage.info/wp/wp-content/uploads/2022/04/Photoroom_20260703_143055.png",
+      "source": "https://suage.info/stores/suage-plus/",
+      "width": 757,
+      "height": 850
+    }
+  ],
+  "miyoshino": [
+    {
+      "file": "assets/exploration/day4/miyoshino-1.webp",
+      "originalUrl": "https://moula.jp/media/005/202401/IMG_7021.jpg",
+      "source": "https://moula.jp/articles/trip_eat/entry-4360.html",
+      "width": 637,
+      "height": 850
+    },
+    {
+      "file": "assets/exploration/day4/miyoshino-2.webp",
+      "originalUrl": "https://p1-43e790c9.imageflux.jp/c!/w=768,h=576,ir=auto,a=0,u=0,f=webp,q=75/media/005/202401/IMG_7024.jpg?v=20240104183527",
+      "source": "https://moula.jp/articles/trip_eat/entry-4360.html",
+      "width": 768,
+      "height": 576
+    },
+    {
+      "file": "assets/exploration/day4/miyoshino-3.webp",
+      "originalUrl": "https://p1-43e790c9.imageflux.jp/c!/w=768,h=576,ir=auto,a=0,u=0,f=webp,q=75/media/005/202401/IMG_7027.jpg?v=20240104185259",
+      "source": "https://moula.jp/articles/trip_eat/entry-4360.html",
+      "width": 768,
+      "height": 576
+    }
+  ]
+}
