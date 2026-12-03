@@ -1,0 +1,324 @@
+{
+  "seico": [
+    {
+      "file": "assets/exploration/day8/seico-1.webp",
+      "originalUrl": "https://www.seicomart.co.jp/images/instore/new/20261130_11.jpg",
+      "source": "https://www.seicomart.co.jp/instore/hotchef.html",
+      "width": 700,
+      "height": 700
+    },
+    {
+      "file": "assets/exploration/day8/seico-2.webp",
+      "originalUrl": "https://www.seicomart.co.jp/images/instore/new/20261123_11.jpg",
+      "source": "https://www.seicomart.co.jp/instore/hotchef.html",
+      "width": 700,
+      "height": 700
+    },
+    {
+      "file": "assets/exploration/day8/seico-3.webp",
+      "originalUrl": "https://www.seicomart.co.jp/images/instore/hc/side_01.jpg",
+      "source": "https://www.seicomart.co.jp/instore/hotchef.html",
+      "width": 177,
+      "height": 152
+    }
+  ],
+  "usu": [
+    {
+      "file": "assets/exploration/day8/usu-1.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050029/1/data_nexco/1050029_1_main_visual.jpg",
+      "source": "https://www.driveplaza.com/sapa/1050/1050029/1/",
+      "width": 616,
+      "height": 220
+    },
+    {
+      "file": "assets/exploration/day8/usu-2.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050029/1/service/3/940904adc9338d87deaa8fb10d1196f309ce8ebc.jpg",
+      "source": "https://www.driveplaza.com/sapa/1050/1050029/1/",
+      "width": 600,
+      "height": 484
+    },
+    {
+      "file": "assets/exploration/day8/usu-3.webp",
+      "originalUrl": "https://www.driveplaza.com/sapa/1050/1050029/1/service/2/IMG_1388.JPG",
+      "source": "https://www.driveplaza.com/sapa/1050/1050029/1/",
+      "width": 600,
+      "height": 450
+    }
+  ],
+  "yakumo": [
+    {
+      "file": "assets/exploration/day8/yakumo-1.webp",
+      "originalUrl": "https://panorama.town.yakumo.hokkaido.jp/wp/wp-content/themes/panoramapark/images/guide/panorama_main.jpg",
+      "source": "https://panorama.town.yakumo.hokkaido.jp/guide/panoramakan/index.html",
+      "width": 640,
+      "height": 350
+    },
+    {
+      "file": "assets/exploration/day8/yakumo-2.webp",
+      "originalUrl": "https://panorama.town.yakumo.hokkaido.jp/wp/wp-content/themes/panoramapark/images/guide/panorama_room.jpg",
+      "source": "https://panorama.town.yakumo.hokkaido.jp/guide/panoramakan/index.html",
+      "width": 300,
+      "height": 200
+    },
+    {
+      "file": "assets/exploration/day8/yakumo-3.webp",
+      "originalUrl": "https://panorama.town.yakumo.hokkaido.jp/wp/wp-content/themes/panoramapark/images/guide/panorama_cafe.jpg",
+      "source": "https://panorama.town.yakumo.hokkaido.jp/guide/panoramakan/index.html",
+      "width": 300,
+      "height": 200
+    }
+  ],
+  "lucky": [
+    {
+      "file": "assets/exploration/day8/lucky-1.webp",
+      "originalUrl": "https://luckypierrot.jp/wp-content/uploads/2016/03/tokura2.jpg",
+      "source": "https://luckypierrot.jp/shop/tokura/",
+      "width": 541,
+      "height": 360
+    },
+    {
+      "file": "assets/exploration/day8/lucky-2.webp",
+      "originalUrl": "http://luckypierrot.jp/wp-content/uploads/2016/03/DSC_4762.jpg",
+      "source": "https://luckypierrot.jp/shop/tokura/",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "file": "assets/exploration/day8/lucky-3.webp",
+      "originalUrl": "http://luckypierrot.jp/wp-content/uploads/2016/03/2008nm12.jpg",
+      "source": "https://luckypierrot.jp/shop/tokura/",
+      "width": 640,
+      "height": 427
+    }
+  ],
+  "kantaro": [
+    {
+      "file": "assets/exploration/day8/kantaro-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTIwNSwicHVyIjoiYmxvYl9pZCJ9fQ==--439c0dbc8e542985fe5952a8b281a53a3c713f3e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/-E5-87-BD-E5-A4-AA-E9-83-8E-20main_130111.jpg",
+      "source": "https://www.hakobura.jp/spots/159",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day8/kantaro-2.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTIwMSwicHVyIjoiYmxvYl9pZCJ9fQ==--ec1537583cf7cd620d496cdfdde4e55c13f889b8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/-E5-87-BD-E5-A4-AA-E9-83-8E-20sub1_130111.jpg",
+      "source": "https://www.hakobura.jp/spots/159",
+      "width": 800,
+      "height": 533
+    },
+    {
+      "file": "assets/exploration/day8/kantaro-3.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTIwMiwicHVyIjoiYmxvYl9pZCJ9fQ==--a968f06e4aeb47cef67ca7a838669dfe33492b66/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/-E5-87-BD-E5-A4-AA-E9-83-8E-20sub2_130111.jpg",
+      "source": "https://www.hakobura.jp/spots/159",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "numanoya": [
+    {
+      "file": "assets/exploration/day8/numanoya-1.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0301/10301_2_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10301.html",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day8/numanoya-2.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0301/10301_1_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10301.html",
+      "width": 1000,
+      "height": 666
+    },
+    {
+      "file": "assets/exploration/day8/numanoya-3.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0301/10301_3_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/spot/detail_10301.html",
+      "width": 1000,
+      "height": 563
+    }
+  ],
+  "tower": [
+    {
+      "file": "assets/exploration/day8/tower-1.webp",
+      "originalUrl": "https://www.goryokaku-tower.co.jp/cms/wp-content/uploads/2026/11/IMG_1170c.jpg",
+      "source": "https://www.goryokaku-tower.co.jp/",
+      "width": 1000,
+      "height": 464
+    },
+    {
+      "file": "assets/exploration/day8/tower-2.webp",
+      "originalUrl": "https://www.goryokaku-tower.co.jp/cms/wp-content/uploads/2026/09/DSC_9306c.jpg",
+      "source": "https://www.goryokaku-tower.co.jp/",
+      "width": 1000,
+      "height": 464
+    },
+    {
+      "file": "assets/exploration/day8/tower-3.webp",
+      "originalUrl": "https://www.goryokaku-tower.co.jp/cms/wp-content/uploads/2026/09/DSC_9181c.jpg",
+      "source": "https://www.goryokaku-tower.co.jp/",
+      "width": 1000,
+      "height": 464
+    }
+  ],
+  "depart": [
+    {
+      "file": "assets/exploration/day8/depart-1.webp",
+      "originalUrl": "https://www.hokkaido-airports.com/ja/hakodate/spend/assets_c/2024/12/hakodate-depart-ippan-thumb-570xauto-5769.jpg",
+      "source": "https://www.hokkaido-airports.com/ja/hakodate/spend/",
+      "width": 570,
+      "height": 321
+    },
+    {
+      "file": "assets/exploration/day8/depart-2.webp",
+      "originalUrl": "https://www.hokkaido-airports.com/ja/hakodate/spend/assets_c/2024/12/royce-thumb-570xauto-5775.jpg",
+      "source": "https://www.hokkaido-airports.com/ja/hakodate/spend/",
+      "width": 570,
+      "height": 321
+    },
+    {
+      "file": "assets/exploration/day8/depart-3.webp",
+      "originalUrl": "https://www.hokkaido-airports.com/ja/hakodate/spend/assets_c/2026/10/hkd-hokkaidookazumarchefuu-thumb-570xauto-14190.jpg",
+      "source": "https://www.hokkaido-airports.com/ja/hakodate/spend/",
+      "width": 570,
+      "height": 340
+    }
+  ],
+  "foodcourt": [
+    {
+      "file": "assets/exploration/day8/foodcourt-1.webp",
+      "originalUrl": "https://www.hokkaido-airports.com/ja/hakodate/spend/assets_c/2025/08/konishifish-thumb-570xauto-8762.jpg",
+      "source": "https://www.hokkaido-airports.com/ja/hakodate/spend/",
+      "width": 570,
+      "height": 380
+    },
+    {
+      "file": "assets/exploration/day8/foodcourt-2.webp",
+      "originalUrl": "https://www.hokkaido-airports.com/ja/hakodate/spend/assets_c/2025/08/hikomabutakitchen-thumb-570xauto-8763.jpg",
+      "source": "https://www.hokkaido-airports.com/ja/hakodate/spend/",
+      "width": 570,
+      "height": 380
+    },
+    {
+      "file": "assets/exploration/day8/foodcourt-3.webp",
+      "originalUrl": "https://www.hokkaido-airports.com/ja/hakodate/spend/assets_c/2025/08/melimeli-thumb-570xauto-8760.jpg",
+      "source": "https://www.hokkaido-airports.com/ja/hakodate/spend/",
+      "width": 570,
+      "height": 380
+    }
+  ],
+  "kanaya": [
+    {
+      "file": "assets/exploration/day8/kanaya-1.webp",
+      "originalUrl": "https://www.e-kanaya.com/images/tempo-01.jpg",
+      "source": "https://www.e-kanaya.com/company.html",
+      "width": 240,
+      "height": 167
+    },
+    {
+      "file": "assets/exploration/day8/kanaya-2.webp",
+      "originalUrl": "https://www.e-kanaya.com/images/s-kanimesi-m.jpg",
+      "source": "https://www.e-kanaya.com/sho.html",
+      "width": 290,
+      "height": 207
+    },
+    {
+      "file": "assets/exploration/day8/kanaya-3.webp",
+      "originalUrl": "https://www.e-kanaya.com/images/tsukudani-07.jpg",
+      "source": "https://www.e-kanaya.com/sho.html",
+      "width": 700,
+      "height": 467
+    }
+  ],
+  "airportculture": [
+    {
+      "file": "assets/exploration/day8/airportculture-1.webp",
+      "originalUrl": "https://www.hokkaido-airports.com/ja/hakodate/spend/assets_c/2025/05/hkd-G4-air-port-ph1-thumb-1280x720-7814.jpg",
+      "source": "https://www.hokkaido-airports.com/ja/hakodate/spend/shop/hkd-G4-air-port/",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day8/airportculture-2.webp",
+      "originalUrl": "https://www.hokkaido-airports.com/ja/hakodate/spend/assets_c/2025/05/hkd-G4-air-port-ph2-thumb-1280x720-7815.jpg",
+      "source": "https://www.hokkaido-airports.com/ja/hakodate/spend/shop/hkd-G4-air-port/",
+      "width": 1000,
+      "height": 563
+    },
+    {
+      "file": "assets/exploration/day8/airportculture-3.webp",
+      "originalUrl": "https://www.hokkaido-airports.com/ja/hakodate/service/assets/images/page-deck.jpg",
+      "source": "https://www.hokkaido-airports.com/ja/hakodate/service/other/deck/",
+      "width": 768,
+      "height": 512
+    }
+  ],
+  "danshaku": [
+    {
+      "file": "assets/exploration/day8/danshaku-1.webp",
+      "originalUrl": "https://danshaku-lounge.com/resource/img/muserum_main01.jpg",
+      "source": "https://danshaku-lounge.com/",
+      "width": 390,
+      "height": 382
+    },
+    {
+      "file": "assets/exploration/day8/danshaku-2.webp",
+      "originalUrl": "https://danshaku-lounge.com/resource/img/takeout01_230420.jpg",
+      "source": "https://danshaku-lounge.com/",
+      "width": 360,
+      "height": 240
+    },
+    {
+      "file": "assets/exploration/day8/danshaku-3.webp",
+      "originalUrl": "https://danshaku-lounge.com/resource/img/shop01.jpg",
+      "source": "https://danshaku-lounge.com/",
+      "width": 210,
+      "height": 210
+    }
+  ],
+  "onuma": [
+    {
+      "file": "assets/exploration/day8/onuma-1.webp",
+      "originalUrl": "https://www.visit-hokkaido.jp/lsc/upfile/spot/0001/0300/10300_6_l.jpg",
+      "source": "https://www.visit-hokkaido.jp/en/spot/detail_10300.html",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day8/onuma-2.webp",
+      "originalUrl": "https://stat.ameba.jp/user_images/20251206/11/nanaenomasa/6b/5e/j/o0787118115727058497.jpg",
+      "source": "https://ameblo.jp/nanaenomasa/entry-12949166286.html",
+      "width": 566,
+      "height": 850
+    },
+    {
+      "file": "assets/exploration/day8/onuma-3.webp",
+      "originalUrl": "https://stat.ameba.jp/user_images/20250126/12/nanaenomasa/70/9d/j/o1134170115537240987.jpg",
+      "source": "https://ameblo.jp/nanaenomasa/entry-12883922198.html",
+      "width": 567,
+      "height": 850
+    }
+  ],
+  "trappistine": [
+    {
+      "file": "assets/exploration/day8/trappistine-1.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTc1NTcsInB1ciI6ImJsb2JfaWQifX0=--26f9d194d56bac5673e89781e9f37bb69bfd109c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzE5MjAsbnVsbF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--01e69bee60917a16ec10d59da33646749ccabdb9/%E2%80%BB%E5%87%BD%E9%A4%A8%E3%81%AE%E7%94%BB%E5%83%8F%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA%E3%83%BC%E2%80%BBTrappistine_convent-1.jpg",
+      "source": "https://www.hakobura.jp/spots/504",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "file": "assets/exploration/day8/trappistine-2.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzI0MSwicHVyIjoiYmxvYl9pZCJ9fQ==--5fd05e67fcf6a84c6269ba64c59c107012d8166e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/190808SY01.JPG",
+      "source": "https://www.hakobura.jp/spots/504",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "file": "assets/exploration/day8/trappistine-3.webp",
+      "originalUrl": "https://www.hakobura.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzI0MiwicHVyIjoiYmxvYl9pZCJ9fQ==--8837b2bfde1a12df38a6bb3df271cffb3b20d2d2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzgwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--c3ea47a333dc975d3fba7ed73400f68ea43143c4/hakobura181212b.jpg",
+      "source": "https://www.hakobura.jp/spots/504",
+      "width": 800,
+      "height": 531
+    }
+  ]
+}
