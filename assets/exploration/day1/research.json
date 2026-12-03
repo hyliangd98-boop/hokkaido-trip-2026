@@ -1,0 +1,183 @@
+{
+  "checkedOn": "2026-12-03",
+  "scope": "Day 1 only; airport → station → bay → Motomachi/ropeway → station; eight source slots retained",
+  "candidateCount": 25,
+  "supplementCount": 1,
+  "photoCount": 78,
+  "savedList": {
+    "url": "https://maps.app.goo.gl/SqKRLP3XDSe2Le6X7",
+    "visiblePlaceCount": 57,
+    "matched": [
+      "函館市青函連絡船記念館摩周丸",
+      "世界第2好吃的烤菠蘿麵包 函館元町店"
+    ],
+    "otherListLimit": "北海道百名店 list not fully reconciled"
+  },
+  "social": {
+    "threads": {
+      "query": "函館 大門横丁",
+      "method": "existing Chrome authenticated search",
+      "usedPosts": [
+        "https://www.threads.com/@suger_uwu_/post/DMaRfQ9TSK1",
+        "https://www.threads.com/@matya0917/post/DbffoniE5zC"
+      ],
+      "limits": "qualitative experience, not winter hours or current queues"
+    },
+    "x": {
+      "queries": [
+        "函館 クリスマス",
+        "OZIO 函館",
+        "はこだてビール"
+      ],
+      "method": "public web index and Chrome search attempt",
+      "limit": "live search redirected to login; no new unverified recommendations added"
+    }
+  },
+  "excluded": [
+    {
+      "name": "元町配水場",
+      "reason": "winter access closed, not ropeway outage fallback",
+      "source": "https://www.city.hakodate.hokkaido.jp/docs/2014022500477/"
+    },
+    {
+      "name": "公会堂緑の学校 12/12 workshop",
+      "reason": "14:00–15:30 ends before 16:30 flight arrival",
+      "source": "https://hakodate-kokaido.jp/2026/11/19/christmasandosyougatudisplaysakuhinn1212dec/"
+    },
+    {
+      "name": "大門バル ¥500 event",
+      "reason": "date not confirmed for 12/12; not advertised as available discount",
+      "source": "https://www.hakobura.jp/spots/221"
+    }
+  ],
+  "verifiedSources": {
+    "miraikan": {
+      "url": "https://www.hakodate-miraikids.jp/miraikan/guide/",
+      "error": null
+    },
+    "miraiphotos": {
+      "url": "https://www.hakodate-miraikids.jp/miraikan/",
+      "error": null
+    },
+    "daimon": {
+      "url": "https://www.hakobura.jp/spots/221",
+      "error": null
+    },
+    "beer": {
+      "url": "https://www.hakodate-factory.com/beer/shop/",
+      "error": null
+    },
+    "beerphotos": {
+      "url": "https://www.hakodate-factory.com/beer/",
+      "error": null
+    },
+    "seaglass": {
+      "url": "https://www.hakobura.jp/spots/771",
+      "error": null
+    },
+    "ozio": {
+      "url": "https://oziodesign.com/",
+      "error": null
+    },
+    "oziophotos": {
+      "url": "https://www.hakobura.jp/spots/690",
+      "error": null
+    },
+    "beerhall": {
+      "url": "https://www.hakobura.jp/spots/119",
+      "error": null
+    },
+    "ajisai": {
+      "url": "https://www.hakobura.jp/spots/22",
+      "error": null
+    },
+    "tutu": {
+      "url": "https://www.hakobura.jp/spots/166",
+      "error": null
+    },
+    "bar": {
+      "url": "https://www.hakobura.jp/spots/964",
+      "error": null
+    },
+    "xmas": {
+      "url": "https://www.hakodatexmas.com/",
+      "error": "HTTPSConnectionPool(host='www.hakodatexmas.com', port=443): Max retries exceeded with url: / (Caused by SSLError(CertificateError(\"hostname 'www.hakodatexmas.com' doesn't match either of '*.secure.ne.jp', 'secure.ne.jp'\")))"
+    },
+    "machisen": {
+      "url": "https://hakomachi.com/facility/elevator/",
+      "error": null
+    },
+    "machisenhours": {
+      "url": "https://hakomachi.com/facility/access/",
+      "error": null
+    },
+    "craft": {
+      "url": "https://www.hakobura.jp/spots/645",
+      "error": null
+    },
+    "lights": {
+      "url": "https://www.hakobura.jp/events/205",
+      "error": null
+    },
+    "church": {
+      "url": "https://www.hakobura.jp/spots/480",
+      "error": null
+    },
+    "harbor": {
+      "url": "https://www.hakobura.jp/spots/685",
+      "error": null
+    },
+    "harbornew": {
+      "url": "https://www.hakobura.jp/spots/667",
+      "error": null
+    },
+    "night": {
+      "url": "https://www.hakobura.jp/features/195",
+      "error": null
+    },
+    "airportguide": {
+      "url": "https://www.hakobura.jp/features/111",
+      "error": null
+    },
+    "mashu": {
+      "url": "https://www.hakobura.jp/spots/531",
+      "error": null
+    },
+    "kokaido": {
+      "url": "https://hakodate-kokaido.jp/",
+      "error": null
+    },
+    "christmas": {
+      "url": "https://www.visit-hokkaido.jp/event/detail_11022.html",
+      "error": null
+    },
+    "beerhallowner": {
+      "url": "https://hkumaiyo.com/",
+      "error": null
+    },
+    "ajisaiowner": {
+      "url": "https://ajisai.tv/",
+      "error": null
+    },
+    "barowner": {
+      "url": "https://tobotoboseifu.com/",
+      "error": null
+    },
+    "beerhalldec": {
+      "url": "https://hkumaiyo.com/news/2026/1101-5380/",
+      "error": null
+    },
+    "ajisaishops": {
+      "url": "https://www.ajisai.tv/shop/",
+      "error": null
+    },
+    "wreath": {
+      "url": "https://hakodate-kokaido.jp/2026/11/19/christmasandosyougatudisplaysakuhinn1212dec/",
+      "error": null
+    },
+    "hachilights": {
+      "url": "https://www.hakobura.jp/events/363",
+      "error": null
+    }
+  }
+}
