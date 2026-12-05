@@ -133,18 +133,18 @@ window.ITINERARY_ROUTES = [
         "source": "https://www.openstreetmap.org/?mlat=41.7730139&mlon=140.7309644"
       },
       {
-        "id": "times",
-        "name": "Times 函館機場店",
-        "lon": 140.8175946,
-        "lat": 41.7769967,
-        "source": "https://www.google.com/maps/search/?api=1&query=times"
-      },
-      {
         "id": "hotel",
         "name": "東橫 INN 函館站前朝市",
         "lon": 140.7246659,
         "lat": 41.77146,
         "source": "https://www.google.com/maps/search/?api=1&query=hotel"
+      },
+      {
+        "id": "times",
+        "name": "Times 函館機場店",
+        "lon": 140.8175946,
+        "lat": 41.7769967,
+        "source": "https://www.google.com/maps/search/?api=1&query=times"
       },
       {
         "id": "numanoya",
@@ -184,10 +184,10 @@ window.ITINERARY_ROUTES = [
         "lat": 41.9259461,
         "lon": 140.657323,
         "source": "https://www.google.com/maps?ftid=0x5f9ef8a19ef693c7:0x9efcbdad1677d129",
-        "from": "hotel"
+        "from": "times"
       }
     ],
-    "note": "12/13 同一張圖串起取車前步行區、15:00 取車、回飯店拿行李、大沼與室蘭；上半天混合步行與計程車，藍線不是步行逐街導航。 新增停留／確認住宿後，撤除舊道路線形，改為完整停靠順序虛線，非道路導航。",
+    "note": "12/13 上午步行／市電逛函館；午餐後先回飯店取行李，帶行李搭計程車到 Times，15:00 取車後直接往大沼與東室蘭。飯店回訪已移到取車前，取車後不再繞回市區。虛線只表示停靠順序，不是可行駛道路或步行逐街導航。",
     "geometry": null
   },
   {

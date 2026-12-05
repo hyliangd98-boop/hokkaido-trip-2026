@@ -71,7 +71,7 @@ assert(itinerary.includes('11:00–12:30') && itinerary.includes('11/30'));
 assert(itinerary.includes('不等於PINN已續住'));
 assert(itinerary.includes('15:00 還車'));
 assert(!itinerary.includes('已設定每天台灣時間09:00檢查'));
-assert(itinerary.includes('itinerary-routes.js?v=20261129'), 'route cache invalidation');
+assert(itinerary.includes('itinerary-routes.js?v=20261205'), 'route cache invalidation');
 console.log(`PASS: ${pages.length} pages, ${places.length} places, 8 maps, 3 photos per place, navigation, local links, privacy and stale-content guards.`);
 vm.runInNewContext(fs.readFileSync(path.join(root, 'other-places.js'), 'utf8'), ctx);
 assert.equal(ctx.window.OTHER_PLACES.length, 14);
