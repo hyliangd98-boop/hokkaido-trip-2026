@@ -46,6 +46,13 @@ window.ITINERARY_ROUTES = [
         "source": "https://www.openstreetmap.org/?mlat=41.7593192&mlon=140.703984"
       },
       {
+        "id": "lucky-marina",
+        "name": "小丑漢堡 Marina末廣店（下山晚餐）",
+        "lat": 41.7668797,
+        "lon": 140.7159801,
+        "source": "https://luckypierrot.jp/shop/marina/"
+      },
+      {
         "id": "hotel",
         "name": "東橫 INN 函館站前朝市",
         "lon": 140.7246659,
@@ -71,7 +78,7 @@ window.ITINERARY_ROUTES = [
         "from": "jjuji"
       }
     ],
-    "note": "12/12 機場到市區後先至長谷川函館ベイ店買小吃，再到東橫INN放行李、在房間吃；吃完搭市電至十字街、步行往纜車看夜景。上山前不排小丑漢堡正餐。藍色虛線為停靠順序，非道路或步行逐街導航。",
+    "note": "12/12 機場到市區後先至長谷川函館ベイ店買小吃，再到東橫INN放行李、在房間吃；吃完搭市電至十字街、步行往纜車看夜景。小丑漢堡改排下山後的Marina末廣店，餐點最後點餐21:30；灣區本店20:30最後點餐，只作提早下山備選。藍色虛線為停靠順序，非道路或步行逐街導航。",
     "geometry": null
   },
   {

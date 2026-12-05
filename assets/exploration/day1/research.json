@@ -1,8 +1,8 @@
 {
   "checkedOn": "2026-12-03",
   "scope": "Day 1 only; airport → station → bay → Motomachi/ropeway → station; eight source slots retained",
-  "candidateCount": 25,
-  "supplementCount": 1,
+  "candidateCount": 24,
+  "supplementCount": 2,
   "photoCount": 78,
   "savedList": {
     "url": "https://maps.app.goo.gl/SqKRLP3XDSe2Le6X7",
@@ -179,5 +179,6 @@
       "url": "https://www.hakobura.jp/events/363",
       "error": null
     }
-  }
+  },
+  "routingUpdate": "2026-12-05: existing Marina restaurant record moved to stop 8 as scheduled post-ropeway meal supplement; official food last order 21:30, bay-area original store last order20:30. Existing three photos retained."
 }
