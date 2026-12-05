@@ -11,6 +11,13 @@ window.ITINERARY_ROUTES = [
         "source": "https://www.openstreetmap.org/node/11708147903"
       },
       {
+        "id": "hasebay",
+        "name": "長谷川商店 函館ベイ店（先買小吃）",
+        "lat": 41.769834,
+        "lon": 140.7231846,
+        "source": "https://www.google.com/maps?ftid=0x5f9ef300518b0e0b:0x7c7c66d71a8ab6c2"
+      },
+      {
         "id": "hotel",
         "name": "東橫 INN 函館站前朝市",
         "lon": 140.7246659,
@@ -23,13 +30,6 @@ window.ITINERARY_ROUTES = [
         "lon": 140.7194843,
         "lat": 41.7643973,
         "source": "https://www.google.com/maps/search/?api=1&query=jjuji"
-      },
-      {
-        "id": "lucky",
-        "name": "小丑漢堡灣區本店",
-        "lon": 140.7148941,
-        "lat": 41.765794,
-        "source": "https://www.openstreetmap.org/?mlat=41.765794&mlon=140.7148941"
       },
       {
         "id": "ropeway",
@@ -61,9 +61,17 @@ window.ITINERARY_ROUTES = [
         "lon": 140.7195499,
         "lat": 41.7621527,
         "source": "https://www.openstreetmap.org/?mlat=41.7621527&mlon=140.7195499"
+      },
+      {
+        "id": "lucky",
+        "name": "小丑漢堡灣區本店（另行用餐備選）",
+        "lon": 140.7148941,
+        "lat": 41.765794,
+        "source": "https://www.openstreetmap.org/?mlat=41.765794&mlon=140.7148941",
+        "from": "jjuji"
       }
     ],
-    "note": "12/12 為機場交通＋市電＋步行＋纜車的完整順序示意，藍色虛線不是開車上函館山的道路。",
+    "note": "12/12 機場到市區後先至長谷川函館ベイ店買小吃，再到東橫INN放行李、在房間吃；吃完搭市電至十字街、步行往纜車看夜景。上山前不排小丑漢堡正餐。藍色虛線為停靠順序，非道路或步行逐街導航。",
     "geometry": null
   },
   {
