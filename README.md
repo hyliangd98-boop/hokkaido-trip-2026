@@ -18,7 +18,9 @@
 
 ## 後續編輯
 
-2026-12-06：依Henry要求，僅在第一天第二張「先到長谷川買小吃」卡片的導航旁新增「問GPT」測試連結。原始HTML保存完整`https://chatgpt.com/?prompt=...`連結，journal抽取並放至導航旁，不用JavaScript跳轉或第三方服務；prompt只包含公開分店地址、旅行日期與既有行程，不包含訂單、帳號或定位。ChatGPT官方`https://chatgpt.com/.well-known/apple-app-site-association`目前列出根路徑`prompt`與`q`非空參數可作iOS Universal Link；已用真實Chrome驗證`prompt`會預填輸入框、未自動送出。iPhone是否實際交接至App、App是否保留文字仍待使用者實測；不宣稱已完成原生App測試。其他卡片不加按鈕。
+2026-12-06：依Henry實測回饋，長谷川測試按鈕的prompt改為到店前／抵達當下查詢：以提問時日本時間查營業與臨休、入口和點餐取餐付款、推薦餐點價格、近期消息與必要替代；優先分店官方，再查Google Maps評論、X、Threads，區分來源日期與未確認的排隊／庫存。保留12/12規劃背景但不視為今天。
+
+2026-12-06：依Henry要求，僅在第一天第二張「先到長谷川買小吃」卡片的導航旁新增「問GPT」測試連結。原始HTML保存完整`https://chatgpt.com/?prompt=...`連結，journal抽取並放至導航旁，不用JavaScript跳轉或第三方服務；prompt只包含公開分店地址、旅行日期與既有行程，不包含訂單、帳號或定位。ChatGPT官方`https://chatgpt.com/.well-known/apple-app-site-association`目前列出根路徑`prompt`與`q`非空參數可作iOS Universal Link；已用真實Chrome驗證`prompt`會預填輸入框、未自動送出。Henry已於同日回報iPhone開啟App並帶入prompt測試成功。其他卡片不加按鈕。
 
 2026-12-05：Henry追加第一天下山吃小丑漢堡，主線採Marina末廣店（餐點L.O.21:30、22時閉店）；灣區本店L.O.20:30僅提早下山時改選。既有Marina三張來源照片與資訊移到下山卡，改列主線補充，第一日探索計24候選＋2補充，總筆數與照片不變。同步HTML、journal與地圖停靠順序。
 
