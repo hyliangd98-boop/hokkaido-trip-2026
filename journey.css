@@ -38,10 +38,14 @@ body.journey{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 @media(min-width:1500px){.exploration-photos{grid-auto-columns:calc((100% - 24px)/3)}.exploration-photos img{height:165px}}
 @media(max-width:700px){.route-exploration>summary{padding:16px 14px;gap:8px}.exploration-summary-sub{max-width:190px}.exploration-count{font-size:.875rem}.exploration-content{padding:18px 14px}.exploration-photos{grid-auto-columns:88%}.exploration-photos img{height:190px}.exploration-place{padding:20px 0}.exploration-place h4{font-size:1.125rem}}
 
-/* Single-card ChatGPT handoff pilot; the source anchor also works without JS. */
+/* Arrival briefings beside navigation, including discovery and optional places. */
 .journey .stop-title.has-gpt-action h3{min-width:0;flex:1}
 .journey .stop-actions{display:flex;gap:6px;align-items:center;flex-shrink:0;margin-top:5px}
 .journey .gpt-prompt-link{font-size:10px;flex-shrink:0;color:var(--green);background:var(--sage);text-decoration:none;border:1px solid var(--line);padding:2px 7px;border-radius:5px;white-space:nowrap}
 .journey .stop-actions>a{display:inline-flex;align-items:center;justify-content:center;min-height:30px;margin-top:0}
 .journey .gpt-prompt-link:hover{background:#e5eddd}
 @media(max-width:700px){.journey .stop-actions>a{font-size:9px;padding:3px 6px}}
+
+.journey .place-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.journey .place-actions .gpt-prompt-link,.journey .exploration-links .gpt-prompt-link{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:5px 10px;font-size:12px}
+@media(max-width:700px){.journey .stop-title.has-gpt-action{flex-wrap:wrap}.journey .stop-actions{flex-wrap:wrap;max-width:100%}}

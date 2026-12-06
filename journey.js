@@ -410,13 +410,24 @@
   const info=$('.panel-info'),infoTitle=el('h2','','旅程資訊與完整註記');infoTitle.id='info-heading';info.replaceChildren(infoTitle,el('p','panel-intro','行程沿用既有紀錄；營業、活動與路況並非本次重新查證。公開頁不新增私人訂單或記帳。'),globals);
   const dayNotes=el('section','info-card day-notes');info.insertBefore(dayNotes,globals);
   const siteMenu=el('details','mobile-site-menu');siteMenu.append(el('summary','','全站選單'));const nav=$('.site-links').cloneNode(true);nav.setAttribute('aria-label','手機全站導覽');siteMenu.append(nav);$('.topbar>div').append(siteMenu);
+  function placeActions(p){
+    const actions=el('div','place-actions');
+    actions.append(link('Google Maps ↗',p.maps,'text-link'));
+    if(window.TRIP_GPT){
+      const name=p.q&&p.q!==p.name?`${p.name}｜${p.q}`:p.name;
+      const a=link('問 GPT ↗',window.TRIP_GPT.href({name,date:`2026/12/${11+day}`,city:configs[day-1].city,context:p.note,candidate:route.optional.some(s=>s.id===p.id),sources:[p.maps]}),'gpt-prompt-link');
+      a.setAttribute('aria-label',`在ChatGPT查詢${p.name}到訪前與現場即時資訊`);
+      actions.append(a);
+    }
+    return actions;
+  }
   // Every details/photo block is open on first visit; readers may collapse it manually.
   function gallery(p,container){
     const anchor=el('div','place-anchor');if(!document.getElementById(`place-${day}-${p.id}`))anchor.id=`place-${day}-${p.id}`;container.append(anchor);
     container.append(el('p','place-description',p.note),el('span','gallery-label',`${p.name} · 3張參考照片`));
     const track=el('div','photo-track');track.tabIndex=0;track.setAttribute('aria-label',`${p.name}照片，可左右滑動`);
     p.photos.forEach((ph,i)=>{const fig=el('figure'),a=link('',ph.source);a.setAttribute('aria-label',`${p.name}照片${i+1}，查看來源`);const img=el('img');Object.assign(img,{src:ph.url,alt:`${p.name}參考照片${i+1}，非出遊當日現況`,loading:'lazy',decoding:'async',referrerPolicy:'no-referrer',width:600,height:375});img.addEventListener('error',()=>{img.hidden=true;a.append(el('span','photo-missing','圖片暫時無法載入，點此查看來源 ↗'));},{once:true});a.append(img);fig.append(a);const caption=el('figcaption','',`${i+1}/3 · ${ph.title} · `);caption.append(link(new URL(ph.source).hostname,ph.source));fig.append(caption);track.append(fig);});
-    container.append(track,el('p','photo-help','← 左右滑動看三張照片 · 圖片權利歸原作者，非當日雪況／庫存保證'),link('Google Maps ↗',p.maps,'text-link'));
+    container.append(track,el('p','photo-help','← 左右滑動看三張照片 · 圖片權利歸原作者，非當日雪況／庫存保證'),placeActions(p));
   }
   function details(ids,html){const d=el('details','stop-details');d.open=true;d.append(el('summary','',ids.length?'詳細註記與照片':'詳細行程註記'));const c=el('div','detail-content');if(html){const p=el('p','place-description full-source-note');p.innerHTML=html;c.append(p);}ids.forEach(id=>{const p=byId(id);if(p)gallery(p,c);});d.append(c);return d;}
   function badge(text,kind){return el('span',`badge ${kind}`,text);}
@@ -447,7 +458,7 @@
     const ph=byId(cfg.hero)?.photos[0];if(ph){$('#hero-image').src=ph.url;$('#hero-image').alt=`${byId(cfg.hero).name}參考照片，非當日雪況`;$('#hero-source').href=ph.source;$('#hero-source').textContent='圖片來源 ↗';}$('.guardrails p').textContent=cfg.warning;
     $('.dates').querySelectorAll('a').forEach((a,i)=>{a.href=`#day-${i+1}`;a.title=`12/${12+i} ${configs[i].city}`;a.querySelector('span').textContent=['函館','東室蘭','小樽','札幌','札幌・長沼','長沼・旭川','動物園・登別','返台'][i];a.classList.toggle('active',i+1===day);if(i+1===day)a.setAttribute('aria-current','date');else a.removeAttribute('aria-current');});
     const target=$('#timeline');target.replaceChildren();const used=new Set();rows=data.entries.map((entry,i)=>{const [title,...points]=cfg.rows[i];const ids=points.filter(id=>byId(id)&&!used.has(id));ids.forEach(id=>used.add(id));const optional=(optionalRows[day]||[]).includes(i),isBooked=(booked[day]||[]).includes(i);return {...entry,title,points,ids,key:`day-${day}-stop-${i+1}`,tag:(reserved[day]||[]).includes(i)?'已預約':isBooked?'住宿已預訂':(day===5&&[1,2,3].includes(i))?'安排目標／待確認':optional?'彈性／候選':'已排入',kind:(isBooked||(reserved[day]||[]).includes(i))?'booked':optional?'optional':'planned',alert:alerts[day]?.[i]};});
-    rows.forEach((r,i)=>{const article=el('article','timeline-card');article.id=r.key;article.dataset.key=r.key;article.append(el('span','stop-number',String(i+1).padStart(2,'0')));const card=el('div','stop-card'),main=el('div','stop-main'),meta=el('div','stop-meta');meta.append(el('span','stop-time',r.time),badge(r.tag,r.kind));const title=el('div','stop-title'),h=el('h3');const b=el('button','focus-stop',r.title);b.type='button';b.onclick=()=>focusRow(r.key);h.append(b);title.append(h);const p=byId(r.points[0]),point=route.stops.find(p=>p.id===r.points[0]);if(p||point){const navLink=link('導航 ↗',p?.maps||`https://www.google.com/maps/search/?api=1&query=${point.lat},${point.lon}`,'navigate');if(r.gptLink){const actions=el('div','stop-actions');actions.append(navLink);const handoff=el('div');handoff.innerHTML=r.gptLink;actions.append(handoff.firstElementChild);title.classList.add('has-gpt-action');title.append(actions);}else title.append(navLink);}main.append(meta,title);if(r.alert)main.append(el('p','stop-alert',`注意｜${r.alert}`));card.append(main,details(r.ids,r.html));if(r.exploration){const extra=el('div');extra.innerHTML=r.exploration;card.append(extra.firstElementChild);}article.append(card);target.append(article);});
+    rows.forEach((r,i)=>{const article=el('article','timeline-card');article.id=r.key;article.dataset.key=r.key;article.append(el('span','stop-number',String(i+1).padStart(2,'0')));const card=el('div','stop-card'),main=el('div','stop-main'),meta=el('div','stop-meta');meta.append(el('span','stop-time',r.time),badge(r.tag,r.kind));const title=el('div','stop-title'),h=el('h3');const b=el('button','focus-stop',r.title);b.type='button';b.onclick=()=>focusRow(r.key);h.append(b);title.append(h);const p=byId(r.points[0]),point=route.stops.find(p=>p.id===r.points[0]);const actions=el('div','stop-actions');if(p||point)actions.append(link('導航 ↗',p?.maps||`https://www.google.com/maps/search/?api=1&query=${point.lat},${point.lon}`,'navigate'));if(r.gptLink){const handoff=el('div');handoff.innerHTML=r.gptLink;actions.append(handoff.firstElementChild);}if(actions.childElementCount){title.classList.add('has-gpt-action');title.append(actions);}main.append(meta,title);if(r.alert)main.append(el('p','stop-alert',`注意｜${r.alert}`));card.append(main,details(r.ids,r.html));if(r.exploration){const extra=el('div');extra.innerHTML=r.exploration;card.append(extra.firstElementChild);}article.append(card);target.append(article);});
     wireExploration(target);
     // Every main-line photo location remains available, even if it is only a pass-through stop.
     const remaining=places.filter(p=>p.days.includes(day)&&route.stops.some(s=>s.id===p.id)&&!used.has(p.id));remaining.forEach(p=>{const c=el('article','extra-card');const m=el('div','stop-main');m.append(badge('沿途／住宿資料','planned'),el('h3','',p.name));c.append(m,details([p.id]));target.append(c);});

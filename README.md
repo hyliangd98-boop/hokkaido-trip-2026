@@ -18,6 +18,8 @@
 
 ## 後續編輯
 
+2026-12-06：將到訪前／現場「問GPT」擴充到八天75張行程卡、168則沿途探索，以及主線／備選地點的照片資料。`gpt-prompts.js`統一產生情境提問，依名稱加入餐飲、購物、住宿、交通或景點重點；`node scripts/build-gpt-links.mjs`重新產生原始HTML的243個連結，JS版移到導航旁。每則帶公開地點、規劃日期、既有註記與參考連結，要求提問時查核、來源日期與未知現況分開；既有註記不代表即時查證，也不自動送出提問。HTML fallback亦可開啟。
+
 2026-12-06：依Henry實測回饋，長谷川測試按鈕的prompt改為到店前／抵達當下查詢：以提問時日本時間查營業與臨休、入口和點餐取餐付款、推薦餐點價格、近期消息與必要替代；優先分店官方，再查Google Maps評論、X、Threads，區分來源日期與未確認的排隊／庫存。保留12/12規劃背景但不視為今天。
 
 2026-12-06：依Henry要求，僅在第一天第二張「先到長谷川買小吃」卡片的導航旁新增「問GPT」測試連結。原始HTML保存完整`https://chatgpt.com/?prompt=...`連結，journal抽取並放至導航旁，不用JavaScript跳轉或第三方服務；prompt只包含公開分店地址、旅行日期與既有行程，不包含訂單、帳號或定位。ChatGPT官方`https://chatgpt.com/.well-known/apple-app-site-association`目前列出根路徑`prompt`與`q`非空參數可作iOS Universal Link；已用真實Chrome驗證`prompt`會預填輸入框、未自動送出。Henry已於同日回報iPhone開啟App並帶入prompt測試成功。其他卡片不加按鈕。
