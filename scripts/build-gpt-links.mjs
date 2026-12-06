@@ -7,7 +7,7 @@ const root=path.resolve(import.meta.dirname,'..');
 const file=path.join(root,'itinerary.html');
 let html=fs.readFileSync(file,'utf8');
 const ctx={window:{}};
-for(const f of ['gpt-prompts.js','itinerary-places.js','itinerary-routes.js']) vm.runInNewContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
+for(const f of ['gpt-guides.js','gpt-prompts.js','itinerary-places.js','itinerary-routes.js']) vm.runInNewContext(fs.readFileSync(path.join(root,f),'utf8'),ctx);
 const config=fs.readFileSync(path.join(root,'journey.js'),'utf8').match(/const configs = (\[[\s\S]*?\n  \]);/);
 const configs=vm.runInNewContext(`(${config[1]})`,{});
 const decode=s=>s.replace(/&#(x[\da-f]+|\d+);/gi,(_,n)=>String.fromCodePoint(n[0].toLowerCase()==='x'?parseInt(n.slice(1),16):Number(n))).replaceAll('&amp;','&').replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&nbsp;',' ');
@@ -18,30 +18,37 @@ const anchor=data=>`<a class="gpt-prompt-link" href="${escape(ctx.window.TRIP_GP
 let day=0,rows=0,discoveries=0;
 html=html.replace(/<article class="day-card\b[\s\S]*?<\/article>/g,article=>{
   const index=day++,cfg=configs[index],date=`2026/12/${12+index}`;
+  const entries=[...article.matchAll(/<li><time>([\s\S]*?)<\/time><span>([\s\S]*?)<\/span>([\s\S]*?)<\/li>/g)];
   let row=0;
   article=article.replace(/<li><time>([\s\S]*?)<\/time><span>([\s\S]*?)<\/span>([\s\S]*?)<\/li>/g,(_,time,note,rest)=>{
     const [title,...ids]=cfg.rows[row++];
+    const key=`day-${day}-stop-${row}`;
+    const next=entries[row]?`${plain(entries[row][1])}｜${cfg.rows[row][0]}`:'';
     const route=ctx.window.ITINERARY_ROUTES.find(d=>d.day===day);
     const places=ids.map(id=>ctx.window.ITINERARY_PLACES.find(p=>p.id===id)||route.stops.concat(route.optional).find(p=>p.id===id)).filter(Boolean);
     const names=[...new Set(places.map(p=>p.q||p.name))];
     const name=[title,...names].join('｜');
     rest=rest.replace(/\s*<a class="gpt-prompt-link"[\s\S]*?<\/a>/g,'').trimStart();
     rows++;
-    return `<li><time>${time}</time><span>${note}</span>\n${anchor({name,date,time:plain(time),city:cfg.city,context:plain(note),sources:sources(note)})}\n${rest}</li>`;
+    return `<li><time>${time}</time><span>${note}</span>\n${anchor({key,day,name,date,time:plain(time),city:cfg.city,context:plain(note),sources:sources(note),next})}\n${rest}</li>`;
   });
   assert.equal(row,cfg.rows.length,`day ${day} time slots`);
-  article=article.replace(/<section class="exploration-place"[\s\S]*?<\/section>/g,section=>{
+  article=article.replace(/<section class="exploration-place"[\s\S]*?<\/section>/g,(section,offset)=>{
+    const parentIndex=[...article.slice(0,offset).matchAll(/<li><time>/g)].length-1;
+    const next=entries[parentIndex+1]?`${plain(entries[parentIndex+1][1])}｜${cfg.rows[parentIndex+1][0]}`:'';
     section=section.replace(/\s*<a class="gpt-prompt-link"[\s\S]*?<\/a>/g,'');
     const name=plain(section.match(/<h4>([\s\S]*?)<\/h4>/)[1]);
     const note=[...section.matchAll(/<p(?: class="[^"]*")?>([\s\S]*?)<\/p>/g)].slice(0,3).map(m=>plain(m[1])).join(' ');
     const refs=section.match(/<div class="exploration-links">([\s\S]*?)<\/div>/);
     const meta=plain(section.match(/<div class="exploration-place-meta">([\s\S]*?)<\/div>/)?.[1]||'');
-    const data={name,date,city:cfg.city,context:note,candidate:! /原景點補充|已排入|主線補充/.test(meta),sources:sources(refs?.[1]||'')};
+    const key=section.match(/id="([^"]+)"/)[1];
+    const data={key,day,name,date,time:plain(entries[parentIndex][1]),next,city:cfg.city,context:note,candidate:! /原景點補充|已排入|主線補充/.test(meta),sources:sources(refs?.[1]||'')};
     discoveries++;
     return refs ? section.replace(refs[0],refs[0].replace('</div>',anchor(data)+'</div>')) : section.replace('</section>',`<div class="exploration-links">${anchor(data)}</div></section>`);
   });
   return article;
 });
+for(const p of ctx.window.ITINERARY_PLACES)assert(ctx.window.TRIP_GPT_GUIDES.cards[`place-${p.id}`],`Missing gallery guide: ${p.id}`);
 assert.equal(day,8);
 assert.equal(rows,75);
 assert.equal(discoveries,168);

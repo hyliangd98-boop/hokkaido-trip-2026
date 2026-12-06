@@ -415,7 +415,7 @@
     actions.append(link('Google Maps ↗',p.maps,'text-link'));
     if(window.TRIP_GPT){
       const name=p.q&&p.q!==p.name?`${p.name}｜${p.q}`:p.name;
-      const a=link('問 GPT ↗',window.TRIP_GPT.href({name,date:`2026/12/${11+day}`,city:configs[day-1].city,context:p.note,candidate:route.optional.some(s=>s.id===p.id),sources:[p.maps]}),'gpt-prompt-link');
+      const a=link('問 GPT ↗',window.TRIP_GPT.href({key:`place-${p.id}`,day,name,date:`2026/12/${11+day}`,city:configs[day-1].city,context:p.note,candidate:route.optional.some(s=>s.id===p.id),sources:[p.maps]}),'gpt-prompt-link');
       a.setAttribute('aria-label',`在ChatGPT查詢${p.name}到訪前與現場即時資訊`);
       actions.append(a);
     }
