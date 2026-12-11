@@ -79,7 +79,7 @@ window.OTHER_PLACES = [
     "id": "extra-3",
     "name": "ろばのこ（Robanoko）",
     "address": "札幌市中央区大通西17丁目1-7 庭ビル2F",
-    "note": "貼文內文提到的樓上店：繪本、木製玩具、娃娃、遊戲用品",
+    "note": "貼文內文提到的樓上店：繪本、木製玩具、娃娃、遊戲用品。12/11官方核對11–12月11:00–19:00、週日一休，需取捨行程。",
     "source": "https://robanoko.com/pages/about-us",
     "maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%8D%E3%81%B0%E3%81%AE%E3%81%93%EF%BC%88Robanoko%EF%BC%89%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E9%80%9A%E8%A5%BF17%E4%B8%81%E7%9B%AE1-7%20%E5%BA%AD%E3%83%93%E3%83%AB2F",
     "photos": [

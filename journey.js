@@ -20,7 +20,7 @@
       "city": "函館",
       "stay": "東橫 INN · 已預訂",
       "hero": "hakodate",
-      "warning": "長谷川小吃 → 飯店 → 夜景 → 下山小丑漢堡 · Marina餐點最後點餐21:30，當晚再確認",
+      "warning": "約18時到站 · 煙火只作試看候選 · 長谷川→飯店→夜景→Marina，點餐21:30前",
       "rows": [
         [
           "抵達函館",
@@ -128,7 +128,7 @@
       "city": "東室蘭 → 洞爺湖 → 小樽",
       "stay": "OMO5 小樽 · 已預訂",
       "hero": "toya",
-      "warning": "06:30出發 · 道道66只走山麓段 · HANAZONO當天登記，積雪與空位不保證",
+      "warning": "06:30出發 · 道道66只走山麓段 · HANAZONO積雪不足延期，新日未定；確認開放才繞入",
       "rows": [
         [
           "從東室蘭出發",
@@ -159,7 +159,7 @@
           "kutchan"
         ],
         [
-          "雪圈滑坡，玩一場冬天",
+          "雪圈延期中，確認開放才去",
           "hanazono"
         ],
         [
@@ -390,7 +390,7 @@
       ]
     }
   ];
-  const alerts = {"1":{"6":"冬季纜車末班與風況以當晚公告為準。"},"2":{"4":"排隊不可壓縮15時取車。","8":"15時取車固定，駕照正本＋日文譯本＋護照。","13":"不為夜鳴拉麵趕車。"},"3":{"7":"13時只是規劃目標，當日登記、開放與空位未保證。"},"4":{"4":"15時後不可過鳥居登階。","9":"甜點擇一，未訂位。"},"5":{"1":"11/30加工服務終了公告範圍待確認，不能保證12月可做冰箱貼。","2":"服務確認後才下單，目前未製作、未付款。","3":"官方交付可能1–4小時，不保證14:30能取；延誤須縮短公園。","5":"商店17時關，AKARI款式庫存不保證。","6":"瀾山酒店已訂含早；莫埃來後往長沼，雪夜不趕路，22時前入住。"},"6":{"2":"已確認12/17 11:00、2人；先2F報到，最多90分鐘，飲食另計。","5":"若冬季行車延誤，取消白金支線，不趕路。","7":"此時通常已天黑，不保證自然光蒂芬妮綠。"},"7":{"2":"12/18動物園保留，但企鵝散步仍未確認開走。","4":"冬季含休息預留4.5–6小時，暴雪可能更久。","5":"飯店未訂，不保證趕上一泊二食晚餐。"},"8":{"4":"15時還車固定，延誤時取消全部加碼。"}};
+  const alerts = {"1":{"6":"冬季纜車末班與風況以當晚公告為準。"},"2":{"4":"排隊不可壓縮15時取車。","8":"15時取車固定，駕照正本＋日文譯本＋護照。","13":"不為夜鳴拉麵趕車。"},"3":{"7":"12/11官方公告積雪不足延期；未宣布恢復就不繞入，13時非預約。"},"4":{"4":"15時後不可過鳥居登階。","9":"甜點擇一，未訂位。"},"5":{"1":"11/30加工服務終了公告範圍待確認，不能保證12月可做冰箱貼。","2":"服務確認後才下單，目前未製作、未付款。","3":"官方交付可能1–4小時，不保證14:30能取；延誤須縮短公園。","5":"商店17時關，AKARI款式庫存不保證。","6":"瀾山酒店已訂含早；莫埃來後往長沼，雪夜不趕路，22時前入住。"},"6":{"2":"已確認12/17 11:00、2人；先2F報到，最多90分鐘，飲食另計。","5":"若冬季行車延誤，取消白金支線，不趕路。","7":"此時通常已天黑，不保證自然光蒂芬妮綠。"},"7":{"2":"12/18動物園保留，但企鵝散步仍未確認開走。","4":"冬季含休息預留4.5–6小時，暴雪可能更久。","5":"飯店未訂，不保證趕上一泊二食晚餐。"},"8":{"4":"15時還車固定，延誤時取消全部加碼。"}};
   const booked = {1:[2],2:[13],3:[9],4:[5],5:[6]};
   const reserved = {2:[1],6:[2]};
   const optionalRows = {3:[10],4:[7,8,9],5:[1,2,3],8:[2]};
@@ -407,8 +407,9 @@
   const $=s=>document.querySelector(s);
   let day=1,view='plan',filter='all',map,resizeObserver,route,rows=[],groups=[],optionalLayers,showExtras=false,selected;
   const globals=el('div','trip-notes');noteFragments.forEach(n=>globals.append(n));
-  const info=$('.panel-info'),infoTitle=el('h2','','旅程資訊與完整註記');infoTitle.id='info-heading';info.replaceChildren(infoTitle,el('p','panel-intro','行程沿用既有紀錄；營業、活動與路況並非本次重新查證。公開頁不新增私人訂單或記帳。'),globals);
+  const info=$('.panel-info'),infoTitle=el('h2','','旅程資訊與完整註記');infoTitle.id='info-heading';info.replaceChildren(infoTitle,el('p','panel-intro','12/11行前重查主線官方公告、航班時刻、雪圈、寫真館、道路冬封與短期預報；候選店臨休／庫存、住宿付款仍有待確認，依各項日期標記。公開頁不放私人訂單連結。'),globals);
   const dayNotes=el('section','info-card day-notes');info.insertBefore(dayNotes,globals);
+  const departureNote=originalMain.querySelector('#departure-review')?.cloneNode(true);if(departureNote){departureNote.removeAttribute('id');$('.guardrails').after(departureNote);}
   const siteMenu=el('details','mobile-site-menu');siteMenu.append(el('summary','','全站選單'));const nav=$('.site-links').cloneNode(true);nav.setAttribute('aria-label','手機全站導覽');siteMenu.append(nav);$('.topbar>div').append(siteMenu);
   function placeActions(p){
     const actions=el('div','place-actions');

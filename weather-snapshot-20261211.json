@@ -1,0 +1,234 @@
+{
+  "checkedAt": "2026-12-11T11:00:00+09:00",
+  "type": "static forecast snapshot, not live road conditions",
+  "cities": [
+    {
+      "city": "函館",
+      "area": "渡島・檜山地方",
+      "issuedAt": "2026-12-11T11:00:00+09:00",
+      "source": "https://www.jma.go.jp/bosai/forecast/data/forecast/017000.json",
+      "days": [
+        {
+          "date": "2026-12-12",
+          "low": -1,
+          "high": 4,
+          "regionalWeather": "多雲",
+          "reliability": null
+        },
+        {
+          "date": "2026-12-13",
+          "low": -2,
+          "high": 2,
+          "regionalWeather": "多雲",
+          "reliability": null
+        },
+        {
+          "date": "2026-12-14",
+          "low": -4,
+          "high": 1,
+          "regionalWeather": "多雲",
+          "reliability": "B"
+        },
+        {
+          "date": "2026-12-15",
+          "low": -4,
+          "high": 3,
+          "regionalWeather": "多雲偶雪",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-16",
+          "low": -1,
+          "high": 6,
+          "regionalWeather": "多雲",
+          "reliability": "B"
+        },
+        {
+          "date": "2026-12-17",
+          "low": 0,
+          "high": 8,
+          "regionalWeather": "多雲偶雨",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-18",
+          "low": 0,
+          "high": 8,
+          "regionalWeather": "多雲偶雪或雨",
+          "reliability": "C"
+        }
+      ]
+    },
+    {
+      "city": "室蘭",
+      "area": "胆振・日高地方",
+      "issuedAt": "2026-12-11T11:00:00+09:00",
+      "source": "https://www.jma.go.jp/bosai/forecast/data/forecast/015000.json",
+      "days": [
+        {
+          "date": "2026-12-12",
+          "low": 0,
+          "high": 2,
+          "regionalWeather": "多雲",
+          "reliability": null
+        },
+        {
+          "date": "2026-12-13",
+          "low": -1,
+          "high": 1,
+          "regionalWeather": "多雲",
+          "reliability": null
+        },
+        {
+          "date": "2026-12-14",
+          "low": -3,
+          "high": 0,
+          "regionalWeather": "多雲時晴",
+          "reliability": "A"
+        },
+        {
+          "date": "2026-12-15",
+          "low": -3,
+          "high": 2,
+          "regionalWeather": "多雲時晴",
+          "reliability": "A"
+        },
+        {
+          "date": "2026-12-16",
+          "low": 0,
+          "high": 6,
+          "regionalWeather": "晴時多雲",
+          "reliability": "A"
+        },
+        {
+          "date": "2026-12-17",
+          "low": 2,
+          "high": 7,
+          "regionalWeather": "多雲時晴",
+          "reliability": "B"
+        },
+        {
+          "date": "2026-12-18",
+          "low": 0,
+          "high": 6,
+          "regionalWeather": "多雲偶雪或雨",
+          "reliability": "C"
+        }
+      ]
+    },
+    {
+      "city": "札幌",
+      "area": "石狩・空知・後志地方",
+      "issuedAt": "2026-12-11T11:00:00+09:00",
+      "source": "https://www.jma.go.jp/bosai/forecast/data/forecast/016000.json",
+      "days": [
+        {
+          "date": "2026-12-12",
+          "low": -3,
+          "high": 0,
+          "regionalWeather": "多雲時雪",
+          "reliability": null
+        },
+        {
+          "date": "2026-12-13",
+          "low": -4,
+          "high": 0,
+          "regionalWeather": "多雲偶雪",
+          "reliability": null
+        },
+        {
+          "date": "2026-12-14",
+          "low": -4,
+          "high": -2,
+          "regionalWeather": "多雲偶雪",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-15",
+          "low": -6,
+          "high": -1,
+          "regionalWeather": "多雲偶雪",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-16",
+          "low": -4,
+          "high": 4,
+          "regionalWeather": "多雲偶雪或雨",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-17",
+          "low": -4,
+          "high": 6,
+          "regionalWeather": "多雲偶雨",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-18",
+          "low": -2,
+          "high": 5,
+          "regionalWeather": "多雲偶雪或雨",
+          "reliability": "C"
+        }
+      ]
+    },
+    {
+      "city": "旭川",
+      "area": "上川・留萌地方",
+      "issuedAt": "2026-12-11T11:00:00+09:00",
+      "source": "https://www.jma.go.jp/bosai/forecast/data/forecast/012000.json",
+      "days": [
+        {
+          "date": "2026-12-12",
+          "low": -10,
+          "high": -3,
+          "regionalWeather": "多雲轉雪",
+          "reliability": null
+        },
+        {
+          "date": "2026-12-13",
+          "low": -7,
+          "high": -3,
+          "regionalWeather": "多雲時雪",
+          "reliability": null
+        },
+        {
+          "date": "2026-12-14",
+          "low": -12,
+          "high": -4,
+          "regionalWeather": "多雲偶雪",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-15",
+          "low": -16,
+          "high": -5,
+          "regionalWeather": "多雲偶雪",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-16",
+          "low": -8,
+          "high": 1,
+          "regionalWeather": "多雲偶雪或雨",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-17",
+          "low": -6,
+          "high": 3,
+          "regionalWeather": "多雲偶雨",
+          "reliability": "C"
+        },
+        {
+          "date": "2026-12-18",
+          "low": -4,
+          "high": 3,
+          "regionalWeather": "多雲偶雪",
+          "reliability": "C"
+        }
+      ]
+    }
+  ]
+}
