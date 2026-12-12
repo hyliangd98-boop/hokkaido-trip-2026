@@ -17,5 +17,28 @@
       sources.length?`核對地點與參考來源：${sources.slice(0,2).join('、')}`:''
     ].filter(Boolean).join('\n');
   }
-  window.TRIP_GPT={prompt,href:data=>'https://chatgpt.com/?prompt='+encodeURIComponent(prompt(data))};
+  const clockPrefix='提問當下時間（日本，Asia/Tokyo／UTC+09:00）：';
+  function stamp(href,now=new Date()) {
+    const url=new URL(href);
+    if(url.origin!=='https://chatgpt.com'||!url.searchParams.has('prompt'))return href;
+    const parts=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{
+      timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit',
+      hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'
+    }).formatToParts(now).map(p=>[p.type,p.value]));
+    const clock=`${parts.year}/${parts.month}/${parts.day} ${parts.hour}:${parts.minute}:${parts.second}`;
+    const body=url.searchParams.get('prompt').split('\n').filter(line=>!line.startsWith(clockPrefix)).join('\n');
+    url.searchParams.set('prompt',`${clockPrefix}${clock}。這是按下按鈕時的裝置時間；請以此為「現在」，另行核對最新資訊，勿把規劃時段當成目前時間。\n${body}`);
+    return url.href;
+  }
+  window.TRIP_GPT={prompt,stamp,href:data=>'https://chatgpt.com/?prompt='+encodeURIComponent(prompt(data))};
+  // Update the actual link synchronously so normal navigation and iOS app links still work.
+  // Delegation also covers links created later when switching days or opening galleries.
+  if(typeof document!=='undefined') {
+    const refresh=event=>{
+      const a=event.target.closest?.('a.gpt-prompt-link');
+      if(a)a.href=stamp(a.href);
+    };
+    for(const event of ['pointerdown','focusin','contextmenu','click','auxclick'])
+      document.addEventListener(event,refresh,true);
+  }
 })();

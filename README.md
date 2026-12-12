@@ -18,6 +18,8 @@
 
 ## 後續編輯
 
+2026-12-12：所有「問GPT」連結在點擊當下，使用裝置時鐘換算Asia/Tokyo日本時間（含秒）動態加到prompt開頭；不使用建置或載入頁面的固定時間。保留規劃日期／時段，重複點擊會覆寫同一時間行，涵蓋時間軸、沿途探索與備選照片連結；維持一般連結和iOS App開啟方式。
+
 2026-12-11 行前逐頁檢查：八個正式頁面新增具日期的檢查摘要；重查函館機場冬季航班表、函館機場巴士、纜車、Times機場店、HANAZONO雪圈、White Isle、白色戀人寫真館、莫埃來冬季停車、旭山動物園與冬季封路公告。雪圈因積雪不足延期，新日未定；白色戀人改10–19時、17:30最後受理，磁鐵是否受加工服務終了影響仍待確認。地圖12/16終點改長沼，第一天採約18時到函館站。天氣頁以JMA 12/11 11:00 JST資料新增12/12–18四城市預報，`weather-snapshot-20261211.json`保存來源與摘要；沒有12/19預報，也沒有自動刷新。前五晚沿用確認資料，後兩晚未取得新確認，PINN原12/8扣款待驗證；未改訂單。此輪未逐一電話確認168筆探索候選的臨休／庫存。八頁手機版、八天切換、展開收合、地圖與GPT連結由實際Chrome檢查，另執行既有audit與生成器檢查。
 
 主要核對來源：[函館班表](https://www.hokkaido-airports.com/ja/hakodate/airport/time/inter/)、[機場巴士](https://www.hakotaxi.co.jp/shuttlebus/)、[HANAZONO延期公告](https://hanazononiseko.com/en/winter/activities/tube-park)、[寫真館](https://www.shiroikoibitopark.jp/shop/mement-tudor/)、[莫埃來冬季公告](https://moerenumapark.jp/20261025-3/)、[旭山冬季公告](https://www.city.asahikawa.hokkaido.jp/asahiyamazoo/news-blog/osirase/d082799.html)、[二世谷冬封](https://www.town.niseko.lg.jp/information/11918/)。
