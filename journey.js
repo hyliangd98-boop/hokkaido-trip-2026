@@ -95,7 +95,7 @@
           "jiyoken"
         ],
         [
-          "取回行李，搭車去Times",
+          "取回行李，搭巴士去機場轉Times",
           "hotel",
           "times"
         ],
